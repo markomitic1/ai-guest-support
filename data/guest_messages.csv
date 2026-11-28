@@ -1,0 +1,1601 @@
+message,category,priority,group_id
+"Good evening, My payment was declined",Payment,Medium,Payment_2
+"Hi, The internet connection keeps dropping. Thank you",Maintenance,High,Maintenance_7
+"Hi, My security deposit has not been returned. Please help",Payment,Medium,Payment_8
+"Hi, There is a strong burning smell. Can you assist me",Safety,Critical,Safety_5
+"Good evening, The floor is dirty",Cleanliness,Medium,Cleanliness_6
+"Good evening, The washing machine does not work. Thank you",Maintenance,High,Maintenance_5
+"Hello, The bathroom light is broken. Please help",Maintenance,High,Maintenance_9
+"Hello, The description was misleading. Please help",Complaint,Medium,Complaint_6
+"Hi, I was charged twice",Payment,Medium,Payment_0
+"Hi, The refrigerator is not cooling. Can you assist me",Maintenance,High,Maintenance_4
+"Hello, The provided PIN is incorrect. Thank you",Access,High,Access_9
+"Good morning, Is the apartment available next week. Thank you",Reservation,Medium,Reservation_3
+"Good morning, Can you explain the total price. Thank you",Payment,Medium,Payment_9
+"Good evening, Why was I charged an additional fee. Thank you",Payment,Medium,Payment_7
+"Hi, Are pets allowed. Can you assist me",General Inquiry,Low,General Inquiry_4
+"Hello, The apartment was not cleaned properly",Cleanliness,Medium,Cleanliness_0
+I feel unsafe inside the apartment. Please help,Safety,Critical,Safety_9
+"Hi, Can I extend my reservation. Thank you",Reservation,Medium,Reservation_0
+"Good evening, I am locked outside. Thank you",Access,High,Access_4
+The toilet is leaking. Please help,Maintenance,High,Maintenance_3
+"Good evening, The apartment did not meet my expectations. Can you assist me",Complaint,Medium,Complaint_5
+"Good evening, I think there is a gas leak",Safety,Critical,Safety_6
+"Hi, Why was I charged an additional fee",Payment,Medium,Payment_7
+"Hello, Can you explain the total price. Please help",Payment,Medium,Payment_9
+"Hello, The heating is not working",Maintenance,High,Maintenance_0
+"Good evening, Does the building have an elevator. Can you assist me",General Inquiry,Low,General Inquiry_9
+The entrance door is locked. Please help,Access,High,Access_7
+"Good evening, Someone is trying to break into the apartment. Please help",Safety,Critical,Safety_4
+"Good morning, The dishwasher is not working. Please help",Maintenance,High,Maintenance_8
+"Good evening, I think there is a gas leak. Thank you",Safety,Critical,Safety_6
+"Good morning, The dishwasher is not working. Thank you",Maintenance,High,Maintenance_8
+"Good morning, The shower is blocked",Maintenance,High,Maintenance_6
+"Good evening, The amount charged is incorrect. Can you assist me",Payment,Medium,Payment_4
+"Hello, Can I receive an invoice. Can you assist me",Payment,Medium,Payment_1
+"Good evening, The fire alarm is going off. Thank you",Safety,Critical,Safety_2
+"Hello, The dishwasher is not working",Maintenance,High,Maintenance_8
+"Hi, There are sparks coming from the socket",Safety,Critical,Safety_3
+"Good evening, I want to add another guest",Reservation,Medium,Reservation_4
+"Hello, What time is check-in. Thank you",General Inquiry,Low,General Inquiry_0
+"Good evening, When will I receive my refund",Payment,Medium,Payment_3
+"Good evening, The dishes were not washed. Thank you",Cleanliness,Medium,Cleanliness_7
+"Hi, When will I receive my refund. Can you assist me",Payment,Medium,Payment_3
+"Good morning, There is dust everywhere. Can you assist me",Cleanliness,Medium,Cleanliness_2
+"Hi, The bathroom needs cleaning. Please help",Cleanliness,Medium,Cleanliness_3
+"Good morning, The amount charged is incorrect. Please help",Payment,Medium,Payment_4
+"Good morning, I was charged twice",Payment,Medium,Payment_0
+"Hi, I am unhappy with my stay. Can you assist me",Complaint,Medium,Complaint_4
+"Good evening, The description was misleading. Please help",Complaint,Medium,Complaint_6
+"Good evening, I am disappointed with the service. Can you assist me",Complaint,Medium,Complaint_0
+"Good morning, I cannot unlock the front door. Thank you",Access,High,Access_0
+"Good morning, My key is stuck in the lock",Access,High,Access_8
+"Good evening, My security deposit has not been returned. Thank you",Payment,Medium,Payment_8
+"Hello, I think there is a gas leak. Please help",Safety,Critical,Safety_6
+The quality of the accommodation is poor. Can you assist me,Complaint,Medium,Complaint_9
+"Good morning, There is no hot water. Please help",Maintenance,High,Maintenance_1
+"Hello, The air conditioner is broken",Maintenance,High,Maintenance_2
+"Hello, The shower is blocked. Can you assist me",Maintenance,High,Maintenance_6
+There is a strong burning smell,Safety,Critical,Safety_5
+Is smoking allowed,General Inquiry,Low,General Inquiry_8
+"Hi, I smell gas in the apartment. Thank you",Safety,Critical,Safety_0
+"Hi, The dishes were not washed. Please help",Cleanliness,Medium,Cleanliness_7
+"Hello, The customer service was unhelpful. Thank you",Complaint,Medium,Complaint_3
+"Hi, My security deposit has not been returned. Can you assist me",Payment,Medium,Payment_8
+"Hello, The amount charged is incorrect. Thank you",Payment,Medium,Payment_4
+"Hi, The staff was rude. Thank you",Complaint,Medium,Complaint_8
+"Good evening, Can I shorten my stay. Please help",Reservation,Medium,Reservation_7
+"Good evening, The neighbors are very noisy",Complaint,Medium,Complaint_2
+"Hello, The key card does not work. Thank you",Access,High,Access_3
+Is the apartment available next week. Please help,Reservation,Medium,Reservation_3
+"Good morning, There is smoke coming from the kitchen. Please help",Safety,Critical,Safety_1
+The dishwasher is not working. Thank you,Maintenance,High,Maintenance_8
+"Hello, I need to modify my reservation. Please help",Reservation,Medium,Reservation_6
+"Good evening, The dishes were not washed. Can you assist me",Cleanliness,Medium,Cleanliness_7
+"Good morning, I booked the wrong dates. Please help",Reservation,Medium,Reservation_8
+"Good morning, The neighbors are very noisy. Can you assist me",Complaint,Medium,Complaint_2
+The description was misleading. Please help,Complaint,Medium,Complaint_6
+Where is the nearest restaurant. Thank you,General Inquiry,Low,General Inquiry_7
+"Hello, I booked the wrong dates. Can you assist me",Reservation,Medium,Reservation_8
+"Hi, The bathroom needs cleaning. Can you assist me",Cleanliness,Medium,Cleanliness_3
+"Hi, Where is the nearest restaurant. Thank you",General Inquiry,Low,General Inquiry_7
+"Hello, The neighbors are very noisy. Please help",Complaint,Medium,Complaint_2
+Can I pay by credit card. Please help,Payment,Medium,Payment_5
+"Hello, The bed sheets are dirty. Can you assist me",Cleanliness,Medium,Cleanliness_1
+"Hello, Does the building have an elevator. Please help",General Inquiry,Low,General Inquiry_9
+"Good morning, I am unhappy with my stay. Thank you",Complaint,Medium,Complaint_4
+"Hello, I cannot unlock the front door. Can you assist me",Access,High,Access_0
+"Hello, The provided PIN is incorrect. Can you assist me",Access,High,Access_9
+"Hello, I feel unsafe inside the apartment",Safety,Critical,Safety_9
+"Hello, Is there a supermarket nearby. Thank you",General Inquiry,Low,General Inquiry_5
+"Hi, What time is check-in",General Inquiry,Low,General Inquiry_0
+"Good morning, Can I extend my reservation. Thank you",Reservation,Medium,Reservation_0
+"Good evening, There is smoke coming from the kitchen",Safety,Critical,Safety_1
+"Good evening, Where is the nearest restaurant",General Inquiry,Low,General Inquiry_7
+"Hi, My key is stuck in the lock. Can you assist me",Access,High,Access_8
+"Hi, I was charged twice. Thank you",Payment,Medium,Payment_0
+"Good evening, Someone is trying to break into the apartment. Can you assist me",Safety,Critical,Safety_4
+"Hello, The fire alarm is going off. Thank you",Safety,Critical,Safety_2
+Does the apartment have a balcony,General Inquiry,Low,General Inquiry_6
+"Hello, Is there a supermarket nearby",General Inquiry,Low,General Inquiry_5
+"Good morning, I cannot unlock the front door. Can you assist me",Access,High,Access_0
+"Hello, My payment was declined. Thank you",Payment,Medium,Payment_2
+"Good morning, My payment was declined. Thank you",Payment,Medium,Payment_2
+I feel unsafe inside the apartment. Thank you,Safety,Critical,Safety_9
+What is the Wi-Fi password,General Inquiry,Low,General Inquiry_3
+"Good morning, What time is check-out. Please help",General Inquiry,Low,General Inquiry_1
+"Good evening, Does the apartment have a balcony. Please help",General Inquiry,Low,General Inquiry_6
+"Good morning, There is a fire in the building. Please help",Safety,Critical,Safety_8
+"Hi, The apartment did not meet my expectations. Can you assist me",Complaint,Medium,Complaint_5
+"Hello, My payment was declined. Can you assist me",Payment,Medium,Payment_2
+"Hello, The internet connection keeps dropping. Can you assist me",Maintenance,High,Maintenance_7
+"Hi, The quality of the accommodation is poor. Thank you",Complaint,Medium,Complaint_9
+"Hi, My key is stuck in the lock",Access,High,Access_8
+"Good evening, I feel unsafe inside the apartment. Can you assist me",Safety,Critical,Safety_9
+"Good morning, I think there is a gas leak",Safety,Critical,Safety_6
+"Hi, Can you explain the total price. Thank you",Payment,Medium,Payment_9
+"Good evening, The towels have stains. Thank you",Cleanliness,Medium,Cleanliness_4
+"Good evening, The air conditioner is broken. Can you assist me",Maintenance,High,Maintenance_2
+"Hi, I smell gas in the apartment",Safety,Critical,Safety_0
+The description was misleading. Thank you,Complaint,Medium,Complaint_6
+"Hello, The provided PIN is incorrect. Please help",Access,High,Access_9
+"Hello, Where is the nearest restaurant. Thank you",General Inquiry,Low,General Inquiry_7
+The air conditioner is broken. Thank you,Maintenance,High,Maintenance_2
+What time is check-in,General Inquiry,Low,General Inquiry_0
+"Hello, The fire alarm is going off. Can you assist me",Safety,Critical,Safety_2
+"Hi, I want to make a formal complaint. Thank you",Complaint,Medium,Complaint_7
+"Hi, The amount charged is incorrect",Payment,Medium,Payment_4
+Can I shorten my stay. Please help,Reservation,Medium,Reservation_7
+"Good evening, The electrical outlet is burning. Can you assist me",Safety,Critical,Safety_7
+"Good morning, My key is stuck in the lock. Please help",Access,High,Access_8
+"Hello, There is smoke coming from the kitchen",Safety,Critical,Safety_1
+"Hello, There is a strong burning smell. Please help",Safety,Critical,Safety_5
+"Good morning, There is dust everywhere",Cleanliness,Medium,Cleanliness_2
+"Good morning, The toilet is leaking. Please help",Maintenance,High,Maintenance_3
+"Hello, Someone is trying to break into the apartment. Please help",Safety,Critical,Safety_4
+The carpet has stains. Please help,Cleanliness,Medium,Cleanliness_8
+"Good morning, The washing machine does not work. Can you assist me",Maintenance,High,Maintenance_5
+"Good morning, There is a fire in the building",Safety,Critical,Safety_8
+The key card does not work. Can you assist me,Access,High,Access_3
+Can I extend my reservation. Thank you,Reservation,Medium,Reservation_0
+The refrigerator is not cooling. Please help,Maintenance,High,Maintenance_4
+"Good evening, The heating is not working. Can you assist me",Maintenance,High,Maintenance_0
+"Good morning, When will I receive my refund",Payment,Medium,Payment_3
+"Hi, There is rubbish in the kitchen. Can you assist me",Cleanliness,Medium,Cleanliness_5
+"Hello, My key is stuck in the lock",Access,High,Access_8
+"Hi, The staff was rude. Please help",Complaint,Medium,Complaint_8
+"Hi, The air conditioner is broken. Please help",Maintenance,High,Maintenance_2
+"Good evening, I cannot enter the building",Access,High,Access_6
+The neighbors are very noisy,Complaint,Medium,Complaint_2
+"Good evening, The washing machine does not work. Can you assist me",Maintenance,High,Maintenance_5
+"Hi, There is no hot water",Maintenance,High,Maintenance_1
+"Hello, The refrigerator is not cooling. Thank you",Maintenance,High,Maintenance_4
+"Good evening, The bathroom light is broken. Thank you",Maintenance,High,Maintenance_9
+"Hello, I cannot unlock the front door. Thank you",Access,High,Access_0
+"Hi, I am locked outside. Please help",Access,High,Access_4
+"Hi, I cannot enter the building. Thank you",Access,High,Access_6
+"Hi, Does the building have an elevator. Thank you",General Inquiry,Low,General Inquiry_9
+"Hi, Can I book an additional night. Thank you",Reservation,Medium,Reservation_5
+"Hello, Why was I charged an additional fee",Payment,Medium,Payment_7
+"Hello, The smart lock is not responding. Please help",Access,High,Access_5
+"Hi, There is a strong burning smell. Thank you",Safety,Critical,Safety_5
+"Hello, I was charged twice",Payment,Medium,Payment_0
+"Good evening, The refrigerator is not cooling. Please help",Maintenance,High,Maintenance_4
+"Hi, Can I shorten my stay. Please help",Reservation,Medium,Reservation_7
+"Good evening, The dishwasher is not working. Please help",Maintenance,High,Maintenance_8
+"Hi, Can I pay by credit card",Payment,Medium,Payment_5
+"Hi, The customer service was unhelpful. Please help",Complaint,Medium,Complaint_3
+Can I cancel my reservation. Please help,Reservation,Medium,Reservation_2
+"Good morning, I think there is a gas leak. Thank you",Safety,Critical,Safety_6
+"Hi, The entrance door is locked. Can you assist me",Access,High,Access_7
+"Hi, The floor is dirty. Thank you",Cleanliness,Medium,Cleanliness_6
+Can I reserve another apartment. Thank you,Reservation,Medium,Reservation_9
+"Good evening, Can you explain the total price. Thank you",Payment,Medium,Payment_9
+"Good evening, When will I receive my refund. Can you assist me",Payment,Medium,Payment_3
+"Hello, Where is the nearest restaurant",General Inquiry,Low,General Inquiry_7
+"Hello, The smart lock is not responding. Can you assist me",Access,High,Access_5
+The floor is dirty,Cleanliness,Medium,Cleanliness_6
+"Good evening, My payment was declined. Thank you",Payment,Medium,Payment_2
+"Good morning, Are pets allowed",General Inquiry,Low,General Inquiry_4
+"Hi, Can I pay by credit card. Thank you",Payment,Medium,Payment_5
+"Good morning, The provided PIN is incorrect. Please help",Access,High,Access_9
+Does the apartment have a balcony. Can you assist me,General Inquiry,Low,General Inquiry_6
+"Good evening, My key is stuck in the lock",Access,High,Access_8
+I was charged twice. Please help,Payment,Medium,Payment_0
+"Good morning, The floor is dirty. Thank you",Cleanliness,Medium,Cleanliness_6
+"Hello, Is smoking allowed",General Inquiry,Low,General Inquiry_8
+"Good evening, I want to make a formal complaint. Can you assist me",Complaint,Medium,Complaint_7
+The dishwasher is not working,Maintenance,High,Maintenance_8
+"Good evening, Is the apartment available next week. Thank you",Reservation,Medium,Reservation_3
+I need a payment confirmation,Payment,Medium,Payment_6
+The bathroom needs cleaning,Cleanliness,Medium,Cleanliness_3
+"Good evening, I lost the apartment keys. Can you assist me",Access,High,Access_2
+"Good morning, The bathroom light is broken. Thank you",Maintenance,High,Maintenance_9
+"Good morning, Can I book an additional night. Thank you",Reservation,Medium,Reservation_5
+"Hi, Is smoking allowed. Can you assist me",General Inquiry,Low,General Inquiry_8
+The apartment did not meet my expectations. Can you assist me,Complaint,Medium,Complaint_5
+"Hello, Can I book an additional night. Please help",Reservation,Medium,Reservation_5
+"Hi, The heating is not working. Thank you",Maintenance,High,Maintenance_0
+"Hello, The fire alarm is going off",Safety,Critical,Safety_2
+I was charged twice. Can you assist me,Payment,Medium,Payment_0
+"Hello, The neighbors are very noisy",Complaint,Medium,Complaint_2
+"Hello, There is dust everywhere. Thank you",Cleanliness,Medium,Cleanliness_2
+"Hello, Does the apartment have a balcony",General Inquiry,Low,General Inquiry_6
+"Good evening, My key is stuck in the lock. Please help",Access,High,Access_8
+"Hi, I want to add another guest. Thank you",Reservation,Medium,Reservation_4
+"Good morning, The dishes were not washed. Please help",Cleanliness,Medium,Cleanliness_7
+"Hi, The bathroom light is broken",Maintenance,High,Maintenance_9
+"Good morning, My key is stuck in the lock. Thank you",Access,High,Access_8
+"Good morning, I am unhappy with my stay. Please help",Complaint,Medium,Complaint_4
+"Hello, The apartment did not meet my expectations. Please help",Complaint,Medium,Complaint_5
+The quality of the accommodation is poor. Please help,Complaint,Medium,Complaint_9
+The towels have stains. Thank you,Cleanliness,Medium,Cleanliness_4
+"Good evening, What is the Wi-Fi password. Can you assist me",General Inquiry,Low,General Inquiry_3
+"Hi, What is the Wi-Fi password. Can you assist me",General Inquiry,Low,General Inquiry_3
+"Hi, Can I pay by credit card. Please help",Payment,Medium,Payment_5
+"Good evening, Can I extend my reservation. Thank you",Reservation,Medium,Reservation_0
+"Hi, I am locked outside",Access,High,Access_4
+"Good evening, I booked the wrong dates. Please help",Reservation,Medium,Reservation_8
+The staff was rude. Thank you,Complaint,Medium,Complaint_8
+I would like to change my booking dates. Can you assist me,Reservation,Medium,Reservation_1
+"Hello, The electrical outlet is burning",Safety,Critical,Safety_7
+"Hello, Can you explain the total price",Payment,Medium,Payment_9
+"Hello, The amount charged is incorrect. Please help",Payment,Medium,Payment_4
+There are sparks coming from the socket. Please help,Safety,Critical,Safety_3
+Is there a supermarket nearby,General Inquiry,Low,General Inquiry_5
+"Hi, The description was misleading. Can you assist me",Complaint,Medium,Complaint_6
+"Hi, The floor is dirty. Can you assist me",Cleanliness,Medium,Cleanliness_6
+"Hello, I smell gas in the apartment. Thank you",Safety,Critical,Safety_0
+"Good morning, The washing machine does not work. Thank you",Maintenance,High,Maintenance_5
+"Hello, Does the apartment have a balcony. Please help",General Inquiry,Low,General Inquiry_6
+"Hi, There is rubbish in the kitchen. Thank you",Cleanliness,Medium,Cleanliness_5
+"Good evening, The entrance door is locked. Can you assist me",Access,High,Access_7
+"Hi, What time is check-out",General Inquiry,Low,General Inquiry_1
+"Good morning, I am locked outside. Thank you",Access,High,Access_4
+"Good evening, Can I shorten my stay. Can you assist me",Reservation,Medium,Reservation_7
+The heating is not working. Thank you,Maintenance,High,Maintenance_0
+"Hi, The quality of the accommodation is poor",Complaint,Medium,Complaint_9
+"Hi, Can you explain the total price. Please help",Payment,Medium,Payment_9
+Can I shorten my stay. Can you assist me,Reservation,Medium,Reservation_7
+The apartment does not match the photos. Can you assist me,Complaint,Medium,Complaint_1
+I booked the wrong dates. Can you assist me,Reservation,Medium,Reservation_8
+"Good morning, I smell gas in the apartment. Can you assist me",Safety,Critical,Safety_0
+"Hi, Someone is trying to break into the apartment. Can you assist me",Safety,Critical,Safety_4
+"Hello, There is a fire in the building. Thank you",Safety,Critical,Safety_8
+"Good evening, I am disappointed with the service",Complaint,Medium,Complaint_0
+"Good evening, The apartment was not cleaned properly. Please help",Cleanliness,Medium,Cleanliness_0
+"Hello, Is the apartment available next week. Thank you",Reservation,Medium,Reservation_3
+"Hi, Is there a supermarket nearby. Can you assist me",General Inquiry,Low,General Inquiry_5
+"Good evening, What time is check-out. Can you assist me",General Inquiry,Low,General Inquiry_1
+My security deposit has not been returned,Payment,Medium,Payment_8
+"Hi, Does the apartment have a balcony. Thank you",General Inquiry,Low,General Inquiry_6
+There are sparks coming from the socket,Safety,Critical,Safety_3
+I lost the apartment keys. Can you assist me,Access,High,Access_2
+"Good evening, The bathroom light is broken. Can you assist me",Maintenance,High,Maintenance_9
+I am locked outside. Thank you,Access,High,Access_4
+"Hi, I am unhappy with my stay. Please help",Complaint,Medium,Complaint_4
+"Hi, The apartment smells unpleasant. Please help",Cleanliness,Medium,Cleanliness_9
+"Hi, Is parking available. Can you assist me",General Inquiry,Low,General Inquiry_2
+"Good evening, Are pets allowed. Please help",General Inquiry,Low,General Inquiry_4
+"Good morning, There is dust everywhere. Please help",Cleanliness,Medium,Cleanliness_2
+"Hi, I lost the apartment keys. Please help",Access,High,Access_2
+There is no hot water. Please help,Maintenance,High,Maintenance_1
+"Hi, I am disappointed with the service",Complaint,Medium,Complaint_0
+Are pets allowed. Can you assist me,General Inquiry,Low,General Inquiry_4
+"Good morning, I cannot unlock the front door. Please help",Access,High,Access_0
+"Good evening, When will I receive my refund. Please help",Payment,Medium,Payment_3
+"Hello, There is rubbish in the kitchen. Thank you",Cleanliness,Medium,Cleanliness_5
+"Good evening, The description was misleading. Thank you",Complaint,Medium,Complaint_6
+"Hi, There are sparks coming from the socket. Thank you",Safety,Critical,Safety_3
+"Good morning, Can I receive an invoice. Please help",Payment,Medium,Payment_1
+"Good evening, I need to modify my reservation. Can you assist me",Reservation,Medium,Reservation_6
+"Good morning, The smart lock is not responding. Can you assist me",Access,High,Access_5
+"Good morning, I lost the apartment keys",Access,High,Access_2
+"Hi, The towels have stains",Cleanliness,Medium,Cleanliness_4
+"Good evening, My security deposit has not been returned. Please help",Payment,Medium,Payment_8
+"Good evening, Is the apartment available next week. Please help",Reservation,Medium,Reservation_3
+The shower is blocked. Please help,Maintenance,High,Maintenance_6
+"Good evening, The fire alarm is going off. Can you assist me",Safety,Critical,Safety_2
+"Hi, Is the apartment available next week. Thank you",Reservation,Medium,Reservation_3
+"Good evening, Can I pay by credit card",Payment,Medium,Payment_5
+"Hi, The towels have stains. Please help",Cleanliness,Medium,Cleanliness_4
+"Good morning, There is smoke coming from the kitchen",Safety,Critical,Safety_1
+"Good morning, There is a strong burning smell. Thank you",Safety,Critical,Safety_5
+"Good evening, Is there a supermarket nearby. Thank you",General Inquiry,Low,General Inquiry_5
+"Good morning, The carpet has stains. Thank you",Cleanliness,Medium,Cleanliness_8
+I lost the apartment keys. Thank you,Access,High,Access_2
+"Hi, I booked the wrong dates. Can you assist me",Reservation,Medium,Reservation_8
+"Hi, I would like to change my booking dates",Reservation,Medium,Reservation_1
+"Hi, I feel unsafe inside the apartment. Please help",Safety,Critical,Safety_9
+"Good morning, The description was misleading. Please help",Complaint,Medium,Complaint_6
+"Good evening, Can I extend my reservation. Can you assist me",Reservation,Medium,Reservation_0
+"Hi, The staff was rude",Complaint,Medium,Complaint_8
+"Hi, Can I extend my reservation. Can you assist me",Reservation,Medium,Reservation_0
+Can I extend my reservation. Please help,Reservation,Medium,Reservation_0
+"Hi, I was charged twice. Can you assist me",Payment,Medium,Payment_0
+"Good evening, Are pets allowed",General Inquiry,Low,General Inquiry_4
+The toilet is leaking. Can you assist me,Maintenance,High,Maintenance_3
+"Hi, The provided PIN is incorrect. Can you assist me",Access,High,Access_9
+"Good morning, The dishwasher is not working",Maintenance,High,Maintenance_8
+"Hi, I booked the wrong dates",Reservation,Medium,Reservation_8
+"Hello, I was charged twice. Can you assist me",Payment,Medium,Payment_0
+"Hello, I want to add another guest. Thank you",Reservation,Medium,Reservation_4
+"Good morning, There is a strong burning smell. Can you assist me",Safety,Critical,Safety_5
+Can you explain the total price. Thank you,Payment,Medium,Payment_9
+"Hello, Can I shorten my stay",Reservation,Medium,Reservation_7
+"Good evening, The bed sheets are dirty. Can you assist me",Cleanliness,Medium,Cleanliness_1
+"Good evening, The fire alarm is going off. Please help",Safety,Critical,Safety_2
+"Good morning, The description was misleading. Can you assist me",Complaint,Medium,Complaint_6
+"Hi, There is dust everywhere",Cleanliness,Medium,Cleanliness_2
+"Good morning, The carpet has stains. Please help",Cleanliness,Medium,Cleanliness_8
+"Hi, The staff was rude. Can you assist me",Complaint,Medium,Complaint_8
+"Hello, Someone is trying to break into the apartment",Safety,Critical,Safety_4
+The shower is blocked. Can you assist me,Maintenance,High,Maintenance_6
+"Good evening, Does the apartment have a balcony. Thank you",General Inquiry,Low,General Inquiry_6
+The heating is not working. Please help,Maintenance,High,Maintenance_0
+"Hello, I feel unsafe inside the apartment. Can you assist me",Safety,Critical,Safety_9
+Can I receive an invoice,Payment,Medium,Payment_1
+"Good morning, My security deposit has not been returned. Can you assist me",Payment,Medium,Payment_8
+"Hello, The floor is dirty. Please help",Cleanliness,Medium,Cleanliness_6
+"Good evening, The provided PIN is incorrect",Access,High,Access_9
+The bathroom needs cleaning. Please help,Cleanliness,Medium,Cleanliness_3
+"Good morning, When will I receive my refund. Please help",Payment,Medium,Payment_3
+"Good morning, The dishes were not washed. Thank you",Cleanliness,Medium,Cleanliness_7
+"Hello, The shower is blocked",Maintenance,High,Maintenance_6
+"Hello, There are sparks coming from the socket. Can you assist me",Safety,Critical,Safety_3
+"Good morning, The apartment smells unpleasant. Please help",Cleanliness,Medium,Cleanliness_9
+"Good evening, I am locked outside",Access,High,Access_4
+"Good morning, Can I pay by credit card",Payment,Medium,Payment_5
+"Hello, The refrigerator is not cooling. Please help",Maintenance,High,Maintenance_4
+"Hello, I would like to change my booking dates. Please help",Reservation,Medium,Reservation_1
+"Hello, The apartment does not match the photos. Thank you",Complaint,Medium,Complaint_1
+"Good evening, Can I cancel my reservation",Reservation,Medium,Reservation_2
+"Hi, The fire alarm is going off. Thank you",Safety,Critical,Safety_2
+I cannot enter the building. Thank you,Access,High,Access_6
+"Good evening, Can I receive an invoice. Can you assist me",Payment,Medium,Payment_1
+"Hi, I need to modify my reservation",Reservation,Medium,Reservation_6
+"Hi, I would like to change my booking dates. Can you assist me",Reservation,Medium,Reservation_1
+"Good evening, Someone is trying to break into the apartment. Thank you",Safety,Critical,Safety_4
+"Good morning, The apartment does not match the photos. Please help",Complaint,Medium,Complaint_1
+"Good morning, There is a strong burning smell",Safety,Critical,Safety_5
+"Good evening, The amount charged is incorrect. Please help",Payment,Medium,Payment_4
+"Good evening, The apartment smells unpleasant. Please help",Cleanliness,Medium,Cleanliness_9
+"Good morning, The bed sheets are dirty. Please help",Cleanliness,Medium,Cleanliness_1
+"Hi, Is there a supermarket nearby. Thank you",General Inquiry,Low,General Inquiry_5
+The bathroom light is broken,Maintenance,High,Maintenance_9
+"Hi, The smart lock is not responding. Please help",Access,High,Access_5
+"Hello, There is smoke coming from the kitchen. Thank you",Safety,Critical,Safety_1
+"Good morning, The air conditioner is broken. Please help",Maintenance,High,Maintenance_2
+My payment was declined,Payment,Medium,Payment_2
+"Hi, The apartment does not match the photos. Please help",Complaint,Medium,Complaint_1
+"Good evening, The amount charged is incorrect",Payment,Medium,Payment_4
+"Good morning, Is the apartment available next week. Can you assist me",Reservation,Medium,Reservation_3
+"Good morning, Can I cancel my reservation. Thank you",Reservation,Medium,Reservation_2
+"Hello, My key is stuck in the lock. Please help",Access,High,Access_8
+"Hi, The electrical outlet is burning. Can you assist me",Safety,Critical,Safety_7
+"Hello, The apartment did not meet my expectations",Complaint,Medium,Complaint_5
+"Hello, I need to modify my reservation",Reservation,Medium,Reservation_6
+My security deposit has not been returned. Please help,Payment,Medium,Payment_8
+"Good morning, Does the apartment have a balcony. Thank you",General Inquiry,Low,General Inquiry_6
+The towels have stains. Please help,Cleanliness,Medium,Cleanliness_4
+"Good morning, Where is the nearest restaurant. Can you assist me",General Inquiry,Low,General Inquiry_7
+The quality of the accommodation is poor,Complaint,Medium,Complaint_9
+"Hi, The internet connection keeps dropping. Please help",Maintenance,High,Maintenance_7
+"Good evening, Can I receive an invoice. Thank you",Payment,Medium,Payment_1
+"Good evening, Can I extend my reservation",Reservation,Medium,Reservation_0
+There is dust everywhere. Thank you,Cleanliness,Medium,Cleanliness_2
+"Hi, I think there is a gas leak",Safety,Critical,Safety_6
+"Good morning, The entrance door is locked. Thank you",Access,High,Access_7
+"Good morning, The apartment smells unpleasant",Cleanliness,Medium,Cleanliness_9
+I would like to change my booking dates. Thank you,Reservation,Medium,Reservation_1
+The carpet has stains. Can you assist me,Cleanliness,Medium,Cleanliness_8
+The smart lock is not responding,Access,High,Access_5
+"Good morning, Can I reserve another apartment. Please help",Reservation,Medium,Reservation_9
+"Good evening, The staff was rude. Please help",Complaint,Medium,Complaint_8
+"Good morning, The dishwasher is not working. Can you assist me",Maintenance,High,Maintenance_8
+Someone is trying to break into the apartment,Safety,Critical,Safety_4
+"Good morning, The shower is blocked. Thank you",Maintenance,High,Maintenance_6
+"Hello, The entrance door is locked. Please help",Access,High,Access_7
+"Hello, There is no hot water. Can you assist me",Maintenance,High,Maintenance_1
+"Good evening, The access code is not working. Please help",Access,High,Access_1
+"Good evening, I am unhappy with my stay. Thank you",Complaint,Medium,Complaint_4
+"Hello, What time is check-out. Can you assist me",General Inquiry,Low,General Inquiry_1
+The provided PIN is incorrect. Can you assist me,Access,High,Access_9
+"Good morning, The access code is not working. Can you assist me",Access,High,Access_1
+"Hi, Why was I charged an additional fee. Thank you",Payment,Medium,Payment_7
+"Good morning, Can I shorten my stay. Can you assist me",Reservation,Medium,Reservation_7
+"Hello, What time is check-in. Please help",General Inquiry,Low,General Inquiry_0
+"Hello, The apartment smells unpleasant",Cleanliness,Medium,Cleanliness_9
+Can I cancel my reservation. Thank you,Reservation,Medium,Reservation_2
+"Good morning, The bathroom needs cleaning. Can you assist me",Cleanliness,Medium,Cleanliness_3
+"Good evening, The customer service was unhelpful. Please help",Complaint,Medium,Complaint_3
+The dishes were not washed. Please help,Cleanliness,Medium,Cleanliness_7
+Can you explain the total price,Payment,Medium,Payment_9
+"Hi, I am unhappy with my stay. Thank you",Complaint,Medium,Complaint_4
+"Good morning, Does the apartment have a balcony. Please help",General Inquiry,Low,General Inquiry_6
+"Good evening, What time is check-out. Please help",General Inquiry,Low,General Inquiry_1
+"Hi, Why was I charged an additional fee. Please help",Payment,Medium,Payment_7
+"Hi, Someone is trying to break into the apartment. Thank you",Safety,Critical,Safety_4
+I was charged twice,Payment,Medium,Payment_0
+"Good morning, Someone is trying to break into the apartment",Safety,Critical,Safety_4
+Can I book an additional night,Reservation,Medium,Reservation_5
+"Good evening, The washing machine does not work",Maintenance,High,Maintenance_5
+"Good morning, The refrigerator is not cooling",Maintenance,High,Maintenance_4
+"Good evening, Is smoking allowed. Thank you",General Inquiry,Low,General Inquiry_8
+"Hello, I think there is a gas leak. Thank you",Safety,Critical,Safety_6
+"Good morning, There are sparks coming from the socket. Please help",Safety,Critical,Safety_3
+The access code is not working,Access,High,Access_1
+"Good morning, Is the apartment available next week",Reservation,Medium,Reservation_3
+The floor is dirty. Thank you,Cleanliness,Medium,Cleanliness_6
+"Good evening, The apartment does not match the photos. Thank you",Complaint,Medium,Complaint_1
+"Hi, There is smoke coming from the kitchen",Safety,Critical,Safety_1
+"Hi, Is the apartment available next week",Reservation,Medium,Reservation_3
+"Hello, There is a fire in the building. Please help",Safety,Critical,Safety_8
+"Good morning, Does the apartment have a balcony",General Inquiry,Low,General Inquiry_6
+"Hello, The internet connection keeps dropping",Maintenance,High,Maintenance_7
+"Good morning, The electrical outlet is burning. Thank you",Safety,Critical,Safety_7
+I booked the wrong dates. Please help,Reservation,Medium,Reservation_8
+"Good evening, What is the Wi-Fi password",General Inquiry,Low,General Inquiry_3
+"Hello, The access code is not working. Can you assist me",Access,High,Access_1
+"Hello, Can I shorten my stay. Thank you",Reservation,Medium,Reservation_7
+"Hi, The dishes were not washed. Thank you",Cleanliness,Medium,Cleanliness_7
+"Hello, I cannot enter the building",Access,High,Access_6
+"Good morning, The bathroom needs cleaning. Please help",Cleanliness,Medium,Cleanliness_3
+"Hello, Is the apartment available next week. Please help",Reservation,Medium,Reservation_3
+"Hi, The quality of the accommodation is poor. Can you assist me",Complaint,Medium,Complaint_9
+"Good morning, There is rubbish in the kitchen. Can you assist me",Cleanliness,Medium,Cleanliness_5
+The provided PIN is incorrect. Please help,Access,High,Access_9
+"Hello, Is smoking allowed. Please help",General Inquiry,Low,General Inquiry_8
+"Hello, The electrical outlet is burning. Can you assist me",Safety,Critical,Safety_7
+"Hello, Is there a supermarket nearby. Please help",General Inquiry,Low,General Inquiry_5
+"Good evening, The floor is dirty. Can you assist me",Cleanliness,Medium,Cleanliness_6
+"Hi, What is the Wi-Fi password. Thank you",General Inquiry,Low,General Inquiry_3
+"Good morning, There is smoke coming from the kitchen. Can you assist me",Safety,Critical,Safety_1
+The customer service was unhelpful. Can you assist me,Complaint,Medium,Complaint_3
+Is the apartment available next week,Reservation,Medium,Reservation_3
+"Good morning, I booked the wrong dates. Can you assist me",Reservation,Medium,Reservation_8
+The apartment smells unpleasant. Please help,Cleanliness,Medium,Cleanliness_9
+I want to add another guest. Thank you,Reservation,Medium,Reservation_4
+I booked the wrong dates,Reservation,Medium,Reservation_8
+I cannot enter the building,Access,High,Access_6
+There is rubbish in the kitchen. Can you assist me,Cleanliness,Medium,Cleanliness_5
+"Good morning, I feel unsafe inside the apartment. Please help",Safety,Critical,Safety_9
+"Hi, Can I reserve another apartment. Please help",Reservation,Medium,Reservation_9
+"Hi, The bathroom needs cleaning. Thank you",Cleanliness,Medium,Cleanliness_3
+"Hello, I need a payment confirmation. Thank you",Payment,Medium,Payment_6
+"Hi, The bathroom light is broken. Can you assist me",Maintenance,High,Maintenance_9
+"Hi, There is a fire in the building",Safety,Critical,Safety_8
+"Good morning, The apartment does not match the photos. Can you assist me",Complaint,Medium,Complaint_1
+"Good evening, The quality of the accommodation is poor. Please help",Complaint,Medium,Complaint_9
+"Good morning, The apartment smells unpleasant. Can you assist me",Cleanliness,Medium,Cleanliness_9
+When will I receive my refund. Can you assist me,Payment,Medium,Payment_3
+"Good morning, The entrance door is locked. Please help",Access,High,Access_7
+"Hi, When will I receive my refund. Thank you",Payment,Medium,Payment_3
+"Good evening, Is the apartment available next week",Reservation,Medium,Reservation_3
+"Hello, Are pets allowed. Please help",General Inquiry,Low,General Inquiry_4
+The heating is not working,Maintenance,High,Maintenance_0
+I lost the apartment keys,Access,High,Access_2
+"Good evening, There is smoke coming from the kitchen. Please help",Safety,Critical,Safety_1
+"Good morning, Can I shorten my stay",Reservation,Medium,Reservation_7
+"Hi, What time is check-out. Please help",General Inquiry,Low,General Inquiry_1
+"Hello, The staff was rude. Please help",Complaint,Medium,Complaint_8
+Is smoking allowed. Can you assist me,General Inquiry,Low,General Inquiry_8
+"Hi, The bed sheets are dirty",Cleanliness,Medium,Cleanliness_1
+The floor is dirty. Please help,Cleanliness,Medium,Cleanliness_6
+"Hi, What is the Wi-Fi password",General Inquiry,Low,General Inquiry_3
+The customer service was unhelpful. Please help,Complaint,Medium,Complaint_3
+"Hi, The key card does not work. Thank you",Access,High,Access_3
+"Hi, Can I receive an invoice",Payment,Medium,Payment_1
+"Hello, My security deposit has not been returned. Can you assist me",Payment,Medium,Payment_8
+"Hello, Are pets allowed. Thank you",General Inquiry,Low,General Inquiry_4
+Does the building have an elevator,General Inquiry,Low,General Inquiry_9
+Is the apartment available next week. Thank you,Reservation,Medium,Reservation_3
+I am disappointed with the service. Can you assist me,Complaint,Medium,Complaint_0
+"Hello, The bed sheets are dirty. Please help",Cleanliness,Medium,Cleanliness_1
+"Good morning, Can I cancel my reservation. Please help",Reservation,Medium,Reservation_2
+"Hello, The dishes were not washed",Cleanliness,Medium,Cleanliness_7
+"Good evening, I want to make a formal complaint. Thank you",Complaint,Medium,Complaint_7
+"Good evening, I smell gas in the apartment. Please help",Safety,Critical,Safety_0
+I need a payment confirmation. Can you assist me,Payment,Medium,Payment_6
+When will I receive my refund. Please help,Payment,Medium,Payment_3
+"Good evening, Does the building have an elevator",General Inquiry,Low,General Inquiry_9
+There is no hot water,Maintenance,High,Maintenance_1
+"Hello, The heating is not working. Thank you",Maintenance,High,Maintenance_0
+"Good evening, I cannot enter the building. Can you assist me",Access,High,Access_6
+"Good morning, Does the apartment have a balcony. Can you assist me",General Inquiry,Low,General Inquiry_6
+"Hello, The shower is blocked. Thank you",Maintenance,High,Maintenance_6
+"Good morning, The heating is not working. Can you assist me",Maintenance,High,Maintenance_0
+"Hi, The shower is blocked",Maintenance,High,Maintenance_6
+My key is stuck in the lock. Thank you,Access,High,Access_8
+I lost the apartment keys. Please help,Access,High,Access_2
+The provided PIN is incorrect. Thank you,Access,High,Access_9
+"Good evening, Can I cancel my reservation. Please help",Reservation,Medium,Reservation_2
+There is smoke coming from the kitchen. Please help,Safety,Critical,Safety_1
+"Hi, I booked the wrong dates. Please help",Reservation,Medium,Reservation_8
+"Good evening, The provided PIN is incorrect. Thank you",Access,High,Access_9
+My payment was declined. Please help,Payment,Medium,Payment_2
+"Good morning, Is parking available. Can you assist me",General Inquiry,Low,General Inquiry_2
+"Good morning, The floor is dirty. Please help",Cleanliness,Medium,Cleanliness_6
+"Good morning, What is the Wi-Fi password. Can you assist me",General Inquiry,Low,General Inquiry_3
+"Good morning, Why was I charged an additional fee. Please help",Payment,Medium,Payment_7
+"Good evening, The entrance door is locked. Thank you",Access,High,Access_7
+"Good evening, Is parking available. Please help",General Inquiry,Low,General Inquiry_2
+"Hello, Can I receive an invoice. Thank you",Payment,Medium,Payment_1
+The bed sheets are dirty. Can you assist me,Cleanliness,Medium,Cleanliness_1
+"Hello, Can I extend my reservation",Reservation,Medium,Reservation_0
+"Good morning, The access code is not working. Thank you",Access,High,Access_1
+I want to make a formal complaint,Complaint,Medium,Complaint_7
+"Hi, I want to add another guest. Can you assist me",Reservation,Medium,Reservation_4
+"Hi, The provided PIN is incorrect. Please help",Access,High,Access_9
+Can I receive an invoice. Please help,Payment,Medium,Payment_1
+"Hi, There is a fire in the building. Please help",Safety,Critical,Safety_8
+"Good evening, There is a fire in the building",Safety,Critical,Safety_8
+The description was misleading,Complaint,Medium,Complaint_6
+"Good morning, Does the building have an elevator. Thank you",General Inquiry,Low,General Inquiry_9
+"Good evening, I booked the wrong dates",Reservation,Medium,Reservation_8
+Are pets allowed,General Inquiry,Low,General Inquiry_4
+Can you explain the total price. Please help,Payment,Medium,Payment_9
+"Good evening, The neighbors are very noisy. Thank you",Complaint,Medium,Complaint_2
+"Hi, There is dust everywhere. Can you assist me",Cleanliness,Medium,Cleanliness_2
+"Good morning, The internet connection keeps dropping. Please help",Maintenance,High,Maintenance_7
+There is rubbish in the kitchen. Thank you,Cleanliness,Medium,Cleanliness_5
+"Hi, Can I extend my reservation",Reservation,Medium,Reservation_0
+"Hello, The amount charged is incorrect",Payment,Medium,Payment_4
+"Hi, There are sparks coming from the socket. Can you assist me",Safety,Critical,Safety_3
+"Hello, The customer service was unhelpful. Can you assist me",Complaint,Medium,Complaint_3
+The shower is blocked,Maintenance,High,Maintenance_6
+"Hi, Is parking available",General Inquiry,Low,General Inquiry_2
+"Good morning, Can I extend my reservation. Please help",Reservation,Medium,Reservation_0
+"Hello, The quality of the accommodation is poor. Can you assist me",Complaint,Medium,Complaint_9
+"Hello, The toilet is leaking. Can you assist me",Maintenance,High,Maintenance_3
+The carpet has stains. Thank you,Cleanliness,Medium,Cleanliness_8
+The refrigerator is not cooling. Can you assist me,Maintenance,High,Maintenance_4
+"Good morning, The refrigerator is not cooling. Please help",Maintenance,High,Maintenance_4
+Can I extend my reservation. Can you assist me,Reservation,Medium,Reservation_0
+"Hello, My security deposit has not been returned",Payment,Medium,Payment_8
+"Hi, Is smoking allowed. Please help",General Inquiry,Low,General Inquiry_8
+"Hi, Are pets allowed. Thank you",General Inquiry,Low,General Inquiry_4
+"Good evening, The internet connection keeps dropping. Please help",Maintenance,High,Maintenance_7
+"Good evening, The electrical outlet is burning. Thank you",Safety,Critical,Safety_7
+"Hello, Is there a supermarket nearby. Can you assist me",General Inquiry,Low,General Inquiry_5
+"Hello, Can I cancel my reservation",Reservation,Medium,Reservation_2
+"Good morning, What time is check-out. Can you assist me",General Inquiry,Low,General Inquiry_1
+"Good morning, The bed sheets are dirty",Cleanliness,Medium,Cleanliness_1
+"Hello, The carpet has stains. Please help",Cleanliness,Medium,Cleanliness_8
+"Hello, Can I extend my reservation. Can you assist me",Reservation,Medium,Reservation_0
+"Good morning, I was charged twice. Thank you",Payment,Medium,Payment_0
+"Good evening, My security deposit has not been returned. Can you assist me",Payment,Medium,Payment_8
+There is a fire in the building. Please help,Safety,Critical,Safety_8
+"Good evening, There is dust everywhere",Cleanliness,Medium,Cleanliness_2
+"Good evening, The apartment smells unpleasant. Thank you",Cleanliness,Medium,Cleanliness_9
+I am unhappy with my stay. Please help,Complaint,Medium,Complaint_4
+"Good evening, The refrigerator is not cooling",Maintenance,High,Maintenance_4
+"Good morning, The apartment was not cleaned properly",Cleanliness,Medium,Cleanliness_0
+"Good morning, I am locked outside. Please help",Access,High,Access_4
+"Good morning, I think there is a gas leak. Please help",Safety,Critical,Safety_6
+"Hello, Is parking available. Can you assist me",General Inquiry,Low,General Inquiry_2
+"Hi, I cannot unlock the front door",Access,High,Access_0
+"Good evening, The towels have stains. Can you assist me",Cleanliness,Medium,Cleanliness_4
+"Good morning, The bathroom light is broken. Please help",Maintenance,High,Maintenance_9
+"Good evening, Is the apartment available next week. Can you assist me",Reservation,Medium,Reservation_3
+"Hi, Can I receive an invoice. Please help",Payment,Medium,Payment_1
+What time is check-out,General Inquiry,Low,General Inquiry_1
+"Good morning, I feel unsafe inside the apartment",Safety,Critical,Safety_9
+"Hi, The apartment does not match the photos. Can you assist me",Complaint,Medium,Complaint_1
+There is no hot water. Can you assist me,Maintenance,High,Maintenance_1
+"Good morning, The toilet is leaking. Thank you",Maintenance,High,Maintenance_3
+"Hello, Can I extend my reservation. Thank you",Reservation,Medium,Reservation_0
+"Good morning, What time is check-in",General Inquiry,Low,General Inquiry_0
+"Hello, The shower is blocked. Please help",Maintenance,High,Maintenance_6
+"Good morning, The heating is not working. Thank you",Maintenance,High,Maintenance_0
+What time is check-in. Can you assist me,General Inquiry,Low,General Inquiry_0
+"Hi, I cannot enter the building. Can you assist me",Access,High,Access_6
+"Good evening, The towels have stains. Please help",Cleanliness,Medium,Cleanliness_4
+"Good morning, The customer service was unhelpful. Please help",Complaint,Medium,Complaint_3
+"Good morning, Can I book an additional night. Can you assist me",Reservation,Medium,Reservation_5
+"Hello, I need a payment confirmation. Can you assist me",Payment,Medium,Payment_6
+"Good evening, There is smoke coming from the kitchen. Thank you",Safety,Critical,Safety_1
+Can I receive an invoice. Can you assist me,Payment,Medium,Payment_1
+"Hi, The description was misleading",Complaint,Medium,Complaint_6
+"Hi, I want to add another guest",Reservation,Medium,Reservation_4
+"Good morning, The staff was rude. Thank you",Complaint,Medium,Complaint_8
+There is no hot water. Thank you,Maintenance,High,Maintenance_1
+"Good evening, I am unhappy with my stay. Can you assist me",Complaint,Medium,Complaint_4
+"Hi, The customer service was unhelpful. Can you assist me",Complaint,Medium,Complaint_3
+"Hello, There is a strong burning smell. Can you assist me",Safety,Critical,Safety_5
+"Hi, I cannot enter the building",Access,High,Access_6
+The entrance door is locked. Thank you,Access,High,Access_7
+"Hi, Can I receive an invoice. Thank you",Payment,Medium,Payment_1
+"Good morning, I want to add another guest",Reservation,Medium,Reservation_4
+"Good evening, The bathroom light is broken",Maintenance,High,Maintenance_9
+"Good evening, I want to add another guest. Thank you",Reservation,Medium,Reservation_4
+I am disappointed with the service,Complaint,Medium,Complaint_0
+"Good morning, I was charged twice. Please help",Payment,Medium,Payment_0
+"Hello, I feel unsafe inside the apartment. Thank you",Safety,Critical,Safety_9
+"Good evening, Is smoking allowed. Please help",General Inquiry,Low,General Inquiry_8
+"Good morning, The air conditioner is broken",Maintenance,High,Maintenance_2
+"Hi, The shower is blocked. Can you assist me",Maintenance,High,Maintenance_6
+The neighbors are very noisy. Can you assist me,Complaint,Medium,Complaint_2
+"Good evening, There is a fire in the building. Can you assist me",Safety,Critical,Safety_8
+Can I pay by credit card. Can you assist me,Payment,Medium,Payment_5
+"Hi, The towels have stains. Can you assist me",Cleanliness,Medium,Cleanliness_4
+The customer service was unhelpful,Complaint,Medium,Complaint_3
+There is smoke coming from the kitchen. Thank you,Safety,Critical,Safety_1
+"Good morning, What time is check-out. Thank you",General Inquiry,Low,General Inquiry_1
+"Hi, When will I receive my refund",Payment,Medium,Payment_3
+Is parking available,General Inquiry,Low,General Inquiry_2
+"Hi, Does the apartment have a balcony. Please help",General Inquiry,Low,General Inquiry_6
+"Hi, Can I cancel my reservation. Can you assist me",Reservation,Medium,Reservation_2
+"Good evening, I lost the apartment keys",Access,High,Access_2
+"Good evening, What time is check-in. Can you assist me",General Inquiry,Low,General Inquiry_0
+The air conditioner is broken. Please help,Maintenance,High,Maintenance_2
+The fire alarm is going off,Safety,Critical,Safety_2
+"Good evening, Can I extend my reservation. Please help",Reservation,Medium,Reservation_0
+"Hi, Can I cancel my reservation. Please help",Reservation,Medium,Reservation_2
+"Good morning, What is the Wi-Fi password",General Inquiry,Low,General Inquiry_3
+"Hi, Can I pay by credit card. Can you assist me",Payment,Medium,Payment_5
+"Good morning, The washing machine does not work",Maintenance,High,Maintenance_5
+"Good evening, The key card does not work. Please help",Access,High,Access_3
+"Good morning, The heating is not working",Maintenance,High,Maintenance_0
+"Hi, The amount charged is incorrect. Can you assist me",Payment,Medium,Payment_4
+"Good evening, The toilet is leaking. Can you assist me",Maintenance,High,Maintenance_3
+"Hello, I think there is a gas leak. Can you assist me",Safety,Critical,Safety_6
+What is the Wi-Fi password. Can you assist me,General Inquiry,Low,General Inquiry_3
+"Hi, The neighbors are very noisy. Please help",Complaint,Medium,Complaint_2
+I want to add another guest. Please help,Reservation,Medium,Reservation_4
+"Hi, The apartment was not cleaned properly. Thank you",Cleanliness,Medium,Cleanliness_0
+"Good morning, The smart lock is not responding. Please help",Access,High,Access_5
+"Good morning, Why was I charged an additional fee. Thank you",Payment,Medium,Payment_7
+"Good morning, The apartment did not meet my expectations. Please help",Complaint,Medium,Complaint_5
+Can I reserve another apartment. Can you assist me,Reservation,Medium,Reservation_9
+"Good morning, I want to make a formal complaint. Can you assist me",Complaint,Medium,Complaint_7
+"Good morning, The key card does not work",Access,High,Access_3
+"Hello, The towels have stains. Can you assist me",Cleanliness,Medium,Cleanliness_4
+"Hi, The access code is not working. Please help",Access,High,Access_1
+"Hi, I am disappointed with the service. Can you assist me",Complaint,Medium,Complaint_0
+"Hi, Can you explain the total price. Can you assist me",Payment,Medium,Payment_9
+"Hello, The staff was rude. Thank you",Complaint,Medium,Complaint_8
+I cannot unlock the front door. Please help,Access,High,Access_0
+"Hi, The floor is dirty. Please help",Cleanliness,Medium,Cleanliness_6
+"Hello, I want to add another guest",Reservation,Medium,Reservation_4
+"Good evening, The access code is not working. Can you assist me",Access,High,Access_1
+"Good morning, There are sparks coming from the socket",Safety,Critical,Safety_3
+"Good evening, Is there a supermarket nearby. Can you assist me",General Inquiry,Low,General Inquiry_5
+"Hi, Does the building have an elevator",General Inquiry,Low,General Inquiry_9
+"Good morning, I am locked outside. Can you assist me",Access,High,Access_4
+"Good evening, The access code is not working. Thank you",Access,High,Access_1
+"Good morning, There is smoke coming from the kitchen. Thank you",Safety,Critical,Safety_1
+"Good evening, I am locked outside. Please help",Access,High,Access_4
+I would like to change my booking dates,Reservation,Medium,Reservation_1
+"Hi, The apartment was not cleaned properly",Cleanliness,Medium,Cleanliness_0
+"Good morning, The bathroom needs cleaning. Thank you",Cleanliness,Medium,Cleanliness_3
+"Hi, The neighbors are very noisy. Can you assist me",Complaint,Medium,Complaint_2
+I smell gas in the apartment. Please help,Safety,Critical,Safety_0
+"Good evening, There is dust everywhere. Thank you",Cleanliness,Medium,Cleanliness_2
+"Good evening, There are sparks coming from the socket",Safety,Critical,Safety_3
+"Hello, The dishwasher is not working. Thank you",Maintenance,High,Maintenance_8
+"Good evening, There is a fire in the building. Thank you",Safety,Critical,Safety_8
+"Hello, The customer service was unhelpful",Complaint,Medium,Complaint_3
+There is a fire in the building,Safety,Critical,Safety_8
+"Good morning, Can I pay by credit card. Can you assist me",Payment,Medium,Payment_5
+"Hi, I want to make a formal complaint",Complaint,Medium,Complaint_7
+"Hello, Why was I charged an additional fee. Thank you",Payment,Medium,Payment_7
+There is dust everywhere,Cleanliness,Medium,Cleanliness_2
+"Hi, The customer service was unhelpful",Complaint,Medium,Complaint_3
+There is a strong burning smell. Thank you,Safety,Critical,Safety_5
+"Hello, My payment was declined. Please help",Payment,Medium,Payment_2
+Does the building have an elevator. Please help,General Inquiry,Low,General Inquiry_9
+"Good morning, The neighbors are very noisy. Please help",Complaint,Medium,Complaint_2
+The bathroom light is broken. Please help,Maintenance,High,Maintenance_9
+"Good morning, The smart lock is not responding",Access,High,Access_5
+"Good evening, There is no hot water. Can you assist me",Maintenance,High,Maintenance_1
+The apartment was not cleaned properly. Please help,Cleanliness,Medium,Cleanliness_0
+"Hello, The smart lock is not responding",Access,High,Access_5
+"Good morning, The air conditioner is broken. Thank you",Maintenance,High,Maintenance_2
+"Hello, I was charged twice. Please help",Payment,Medium,Payment_0
+"Hello, Can you explain the total price. Can you assist me",Payment,Medium,Payment_9
+"Good morning, The shower is blocked. Can you assist me",Maintenance,High,Maintenance_6
+"Hi, The access code is not working. Can you assist me",Access,High,Access_1
+"Hi, Where is the nearest restaurant",General Inquiry,Low,General Inquiry_7
+"Hello, The apartment smells unpleasant. Can you assist me",Cleanliness,Medium,Cleanliness_9
+The amount charged is incorrect. Thank you,Payment,Medium,Payment_4
+"Hello, There is no hot water. Please help",Maintenance,High,Maintenance_1
+"Good evening, I need to modify my reservation. Thank you",Reservation,Medium,Reservation_6
+I think there is a gas leak. Thank you,Safety,Critical,Safety_6
+"Good morning, I lost the apartment keys. Please help",Access,High,Access_2
+The apartment smells unpleasant,Cleanliness,Medium,Cleanliness_9
+"Hi, The smart lock is not responding. Can you assist me",Access,High,Access_5
+"Good evening, The dishwasher is not working",Maintenance,High,Maintenance_8
+"Good morning, The electrical outlet is burning",Safety,Critical,Safety_7
+"Good morning, The electrical outlet is burning. Can you assist me",Safety,Critical,Safety_7
+"Good evening, Is smoking allowed",General Inquiry,Low,General Inquiry_8
+Are pets allowed. Please help,General Inquiry,Low,General Inquiry_4
+"Hi, The bathroom light is broken. Please help",Maintenance,High,Maintenance_9
+"Good morning, There are sparks coming from the socket. Can you assist me",Safety,Critical,Safety_3
+The washing machine does not work. Can you assist me,Maintenance,High,Maintenance_5
+"Hi, The heating is not working. Please help",Maintenance,High,Maintenance_0
+"Hello, There are sparks coming from the socket. Please help",Safety,Critical,Safety_3
+"Good morning, The customer service was unhelpful. Thank you",Complaint,Medium,Complaint_3
+"Good evening, The customer service was unhelpful",Complaint,Medium,Complaint_3
+"Good evening, Can I pay by credit card. Thank you",Payment,Medium,Payment_5
+"Good morning, The fire alarm is going off",Safety,Critical,Safety_2
+"Hi, I feel unsafe inside the apartment",Safety,Critical,Safety_9
+"Hi, The apartment smells unpleasant. Thank you",Cleanliness,Medium,Cleanliness_9
+"Hello, The staff was rude",Complaint,Medium,Complaint_8
+"Hello, What time is check-in",General Inquiry,Low,General Inquiry_0
+"Hello, I would like to change my booking dates",Reservation,Medium,Reservation_1
+"Hi, I am locked outside. Can you assist me",Access,High,Access_4
+"Good morning, The customer service was unhelpful. Can you assist me",Complaint,Medium,Complaint_3
+"Good morning, Can I receive an invoice. Can you assist me",Payment,Medium,Payment_1
+"Hello, There is a strong burning smell. Thank you",Safety,Critical,Safety_5
+"Hi, The carpet has stains. Thank you",Cleanliness,Medium,Cleanliness_8
+"Good morning, There is dust everywhere. Thank you",Cleanliness,Medium,Cleanliness_2
+"Good evening, There is rubbish in the kitchen. Thank you",Cleanliness,Medium,Cleanliness_5
+"Good evening, I am locked outside. Can you assist me",Access,High,Access_4
+"Good morning, The dishes were not washed. Can you assist me",Cleanliness,Medium,Cleanliness_7
+"Good morning, The fire alarm is going off. Can you assist me",Safety,Critical,Safety_2
+"Hello, The fire alarm is going off. Please help",Safety,Critical,Safety_2
+I am locked outside,Access,High,Access_4
+"Good morning, Can I book an additional night. Please help",Reservation,Medium,Reservation_5
+"Good evening, The apartment did not meet my expectations. Thank you",Complaint,Medium,Complaint_5
+The staff was rude. Can you assist me,Complaint,Medium,Complaint_8
+"Hi, The smart lock is not responding. Thank you",Access,High,Access_5
+I feel unsafe inside the apartment. Can you assist me,Safety,Critical,Safety_9
+"Hi, My key is stuck in the lock. Thank you",Access,High,Access_8
+"Good morning, The access code is not working",Access,High,Access_1
+"Hello, I want to make a formal complaint. Please help",Complaint,Medium,Complaint_7
+"Good evening, The description was misleading. Can you assist me",Complaint,Medium,Complaint_6
+I need to modify my reservation,Reservation,Medium,Reservation_6
+"Hi, I am locked outside. Thank you",Access,High,Access_4
+What time is check-out. Please help,General Inquiry,Low,General Inquiry_1
+"Good evening, The shower is blocked. Thank you",Maintenance,High,Maintenance_6
+The apartment was not cleaned properly. Can you assist me,Cleanliness,Medium,Cleanliness_0
+What is the Wi-Fi password. Please help,General Inquiry,Low,General Inquiry_3
+Can I shorten my stay. Thank you,Reservation,Medium,Reservation_7
+"Good morning, Can I shorten my stay. Please help",Reservation,Medium,Reservation_7
+"Good evening, I feel unsafe inside the apartment",Safety,Critical,Safety_9
+I am disappointed with the service. Thank you,Complaint,Medium,Complaint_0
+"Hello, There is rubbish in the kitchen. Please help",Cleanliness,Medium,Cleanliness_5
+"Hello, Are pets allowed. Can you assist me",General Inquiry,Low,General Inquiry_4
+I think there is a gas leak. Please help,Safety,Critical,Safety_6
+"Hi, What time is check-in. Can you assist me",General Inquiry,Low,General Inquiry_0
+"Good evening, I feel unsafe inside the apartment. Thank you",Safety,Critical,Safety_9
+"Good evening, The floor is dirty. Please help",Cleanliness,Medium,Cleanliness_6
+"Hi, My payment was declined. Thank you",Payment,Medium,Payment_2
+"Good morning, Can I extend my reservation. Can you assist me",Reservation,Medium,Reservation_0
+"Good morning, The quality of the accommodation is poor. Can you assist me",Complaint,Medium,Complaint_9
+The carpet has stains,Cleanliness,Medium,Cleanliness_8
+"Good evening, The key card does not work. Thank you",Access,High,Access_3
+"Hello, The toilet is leaking",Maintenance,High,Maintenance_3
+"Good evening, I need to modify my reservation",Reservation,Medium,Reservation_6
+Can you explain the total price. Can you assist me,Payment,Medium,Payment_9
+"Hello, Can I extend my reservation. Please help",Reservation,Medium,Reservation_0
+"Good morning, Does the building have an elevator. Can you assist me",General Inquiry,Low,General Inquiry_9
+Are pets allowed. Thank you,General Inquiry,Low,General Inquiry_4
+"Good morning, The entrance door is locked",Access,High,Access_7
+"Good morning, The apartment did not meet my expectations. Thank you",Complaint,Medium,Complaint_5
+"Good evening, Can I reserve another apartment. Can you assist me",Reservation,Medium,Reservation_9
+"Good morning, The amount charged is incorrect",Payment,Medium,Payment_4
+"Hi, Can I book an additional night",Reservation,Medium,Reservation_5
+"Good morning, The bathroom light is broken. Can you assist me",Maintenance,High,Maintenance_9
+"Good evening, The bathroom needs cleaning. Can you assist me",Cleanliness,Medium,Cleanliness_3
+"Good evening, What time is check-in. Thank you",General Inquiry,Low,General Inquiry_0
+"Hello, I was charged twice. Thank you",Payment,Medium,Payment_0
+"Hi, There is rubbish in the kitchen",Cleanliness,Medium,Cleanliness_5
+"Good morning, Why was I charged an additional fee. Can you assist me",Payment,Medium,Payment_7
+"Hello, The access code is not working. Please help",Access,High,Access_1
+"Hello, Is the apartment available next week. Can you assist me",Reservation,Medium,Reservation_3
+"Good morning, Someone is trying to break into the apartment. Can you assist me",Safety,Critical,Safety_4
+"Good evening, I smell gas in the apartment. Thank you",Safety,Critical,Safety_0
+"Good evening, The air conditioner is broken. Please help",Maintenance,High,Maintenance_2
+The washing machine does not work. Please help,Maintenance,High,Maintenance_5
+"Hi, The floor is dirty",Cleanliness,Medium,Cleanliness_6
+The bathroom needs cleaning. Thank you,Cleanliness,Medium,Cleanliness_3
+"Good morning, I want to make a formal complaint. Thank you",Complaint,Medium,Complaint_7
+The apartment does not match the photos. Please help,Complaint,Medium,Complaint_1
+"Hello, I lost the apartment keys. Please help",Access,High,Access_2
+"Hi, The dishwasher is not working",Maintenance,High,Maintenance_8
+"Hi, The apartment does not match the photos. Thank you",Complaint,Medium,Complaint_1
+"Hello, I am disappointed with the service. Can you assist me",Complaint,Medium,Complaint_0
+"Good evening, The floor is dirty. Thank you",Cleanliness,Medium,Cleanliness_6
+"Good morning, The staff was rude. Please help",Complaint,Medium,Complaint_8
+"Hello, Someone is trying to break into the apartment. Can you assist me",Safety,Critical,Safety_4
+"Good morning, I feel unsafe inside the apartment. Can you assist me",Safety,Critical,Safety_9
+"Hi, The shower is blocked. Thank you",Maintenance,High,Maintenance_6
+"Hi, I smell gas in the apartment. Please help",Safety,Critical,Safety_0
+Does the apartment have a balcony. Please help,General Inquiry,Low,General Inquiry_6
+I am locked outside. Please help,Access,High,Access_4
+"Good evening, There is rubbish in the kitchen. Please help",Cleanliness,Medium,Cleanliness_5
+"Hi, The apartment was not cleaned properly. Please help",Cleanliness,Medium,Cleanliness_0
+"Hello, I am locked outside. Please help",Access,High,Access_4
+"Hi, The entrance door is locked",Access,High,Access_7
+"Hello, The key card does not work",Access,High,Access_3
+My key is stuck in the lock. Can you assist me,Access,High,Access_8
+"Hello, What time is check-out",General Inquiry,Low,General Inquiry_1
+"Hello, My security deposit has not been returned. Please help",Payment,Medium,Payment_8
+"Good morning, I need a payment confirmation. Thank you",Payment,Medium,Payment_6
+"Hello, I booked the wrong dates",Reservation,Medium,Reservation_8
+"Good morning, I would like to change my booking dates",Reservation,Medium,Reservation_1
+My security deposit has not been returned. Thank you,Payment,Medium,Payment_8
+"Good evening, Why was I charged an additional fee. Can you assist me",Payment,Medium,Payment_7
+I need a payment confirmation. Please help,Payment,Medium,Payment_6
+"Hello, Is parking available. Please help",General Inquiry,Low,General Inquiry_2
+"Hello, The bed sheets are dirty",Cleanliness,Medium,Cleanliness_1
+"Hello, The apartment does not match the photos. Can you assist me",Complaint,Medium,Complaint_1
+"Good morning, The toilet is leaking. Can you assist me",Maintenance,High,Maintenance_3
+"Hi, The carpet has stains",Cleanliness,Medium,Cleanliness_8
+"Hi, I lost the apartment keys. Thank you",Access,High,Access_2
+The toilet is leaking. Thank you,Maintenance,High,Maintenance_3
+"Good morning, What is the Wi-Fi password. Thank you",General Inquiry,Low,General Inquiry_3
+"Hello, Where is the nearest restaurant. Please help",General Inquiry,Low,General Inquiry_7
+"Hi, I lost the apartment keys. Can you assist me",Access,High,Access_2
+"Good morning, Can I reserve another apartment. Thank you",Reservation,Medium,Reservation_9
+"Good morning, The key card does not work. Please help",Access,High,Access_3
+"Good morning, I want to add another guest. Please help",Reservation,Medium,Reservation_4
+"Hi, The dishes were not washed",Cleanliness,Medium,Cleanliness_7
+"Hi, Can I shorten my stay. Can you assist me",Reservation,Medium,Reservation_7
+"Good morning, I need a payment confirmation. Can you assist me",Payment,Medium,Payment_6
+"Good morning, The refrigerator is not cooling. Can you assist me",Maintenance,High,Maintenance_4
+"Good morning, The apartment smells unpleasant. Thank you",Cleanliness,Medium,Cleanliness_9
+"Good morning, My security deposit has not been returned. Please help",Payment,Medium,Payment_8
+"Hi, The bed sheets are dirty. Please help",Cleanliness,Medium,Cleanliness_1
+"Good evening, The key card does not work",Access,High,Access_3
+"Hello, The bathroom needs cleaning. Please help",Cleanliness,Medium,Cleanliness_3
+"Hi, Can I reserve another apartment. Can you assist me",Reservation,Medium,Reservation_9
+"Hi, The dishes were not washed. Can you assist me",Cleanliness,Medium,Cleanliness_7
+I feel unsafe inside the apartment,Safety,Critical,Safety_9
+"Hello, I am unhappy with my stay. Please help",Complaint,Medium,Complaint_4
+"Good morning, The amount charged is incorrect. Can you assist me",Payment,Medium,Payment_4
+"Hello, I want to make a formal complaint. Can you assist me",Complaint,Medium,Complaint_7
+"Hi, The toilet is leaking. Please help",Maintenance,High,Maintenance_3
+"Hi, There is dust everywhere. Please help",Cleanliness,Medium,Cleanliness_2
+"Hi, My key is stuck in the lock. Please help",Access,High,Access_8
+The air conditioner is broken. Can you assist me,Maintenance,High,Maintenance_2
+"Hi, There is a strong burning smell",Safety,Critical,Safety_5
+"Hello, The apartment does not match the photos",Complaint,Medium,Complaint_1
+"Good evening, Can you explain the total price. Can you assist me",Payment,Medium,Payment_9
+"Good morning, I smell gas in the apartment",Safety,Critical,Safety_0
+"Hi, The entrance door is locked. Thank you",Access,High,Access_7
+"Hi, What time is check-in. Please help",General Inquiry,Low,General Inquiry_0
+"Good evening, The washing machine does not work. Please help",Maintenance,High,Maintenance_5
+"Good morning, The customer service was unhelpful",Complaint,Medium,Complaint_3
+"Good evening, My key is stuck in the lock. Can you assist me",Access,High,Access_8
+"Good evening, The bathroom needs cleaning. Thank you",Cleanliness,Medium,Cleanliness_3
+"Good evening, I need a payment confirmation. Thank you",Payment,Medium,Payment_6
+"Hello, The internet connection keeps dropping. Thank you",Maintenance,High,Maintenance_7
+"Good morning, The entrance door is locked. Can you assist me",Access,High,Access_7
+The fire alarm is going off. Please help,Safety,Critical,Safety_2
+I was charged twice. Thank you,Payment,Medium,Payment_0
+"Good evening, The dishwasher is not working. Can you assist me",Maintenance,High,Maintenance_8
+"Good morning, I was charged twice. Can you assist me",Payment,Medium,Payment_0
+I think there is a gas leak. Can you assist me,Safety,Critical,Safety_6
+"Good morning, I am disappointed with the service. Thank you",Complaint,Medium,Complaint_0
+"Hello, The neighbors are very noisy. Thank you",Complaint,Medium,Complaint_2
+There is rubbish in the kitchen,Cleanliness,Medium,Cleanliness_5
+"Hi, The smart lock is not responding",Access,High,Access_5
+"Hi, The apartment smells unpleasant. Can you assist me",Cleanliness,Medium,Cleanliness_9
+"Good morning, There is rubbish in the kitchen. Thank you",Cleanliness,Medium,Cleanliness_5
+I am disappointed with the service. Please help,Complaint,Medium,Complaint_0
+"Hello, Can I cancel my reservation. Thank you",Reservation,Medium,Reservation_2
+"Hello, Can I book an additional night. Thank you",Reservation,Medium,Reservation_5
+"Hi, My payment was declined. Please help",Payment,Medium,Payment_2
+I need to modify my reservation. Can you assist me,Reservation,Medium,Reservation_6
+Why was I charged an additional fee. Can you assist me,Payment,Medium,Payment_7
+"Good evening, There are sparks coming from the socket. Thank you",Safety,Critical,Safety_3
+I cannot unlock the front door. Can you assist me,Access,High,Access_0
+"Good morning, I booked the wrong dates. Thank you",Reservation,Medium,Reservation_8
+"Hello, The heating is not working. Please help",Maintenance,High,Maintenance_0
+"Hello, The provided PIN is incorrect",Access,High,Access_9
+"Good morning, The towels have stains. Thank you",Cleanliness,Medium,Cleanliness_4
+"Hi, Can you explain the total price",Payment,Medium,Payment_9
+"Good evening, The smart lock is not responding. Can you assist me",Access,High,Access_5
+"Hello, There is smoke coming from the kitchen. Please help",Safety,Critical,Safety_1
+"Hello, Does the apartment have a balcony. Can you assist me",General Inquiry,Low,General Inquiry_6
+"Good morning, The description was misleading. Thank you",Complaint,Medium,Complaint_6
+"Good morning, I am disappointed with the service",Complaint,Medium,Complaint_0
+"Good evening, The neighbors are very noisy. Please help",Complaint,Medium,Complaint_2
+"Good evening, Can I receive an invoice. Please help",Payment,Medium,Payment_1
+"Good evening, The apartment smells unpleasant",Cleanliness,Medium,Cleanliness_9
+"Good morning, What time is check-out",General Inquiry,Low,General Inquiry_1
+"Hi, Where is the nearest restaurant. Please help",General Inquiry,Low,General Inquiry_7
+Is the apartment available next week. Can you assist me,Reservation,Medium,Reservation_3
+The bed sheets are dirty. Thank you,Cleanliness,Medium,Cleanliness_1
+The bed sheets are dirty,Cleanliness,Medium,Cleanliness_1
+"Hi, There is a fire in the building. Can you assist me",Safety,Critical,Safety_8
+"Good evening, My key is stuck in the lock. Thank you",Access,High,Access_8
+"Hello, The apartment smells unpleasant. Thank you",Cleanliness,Medium,Cleanliness_9
+"Good morning, The quality of the accommodation is poor. Please help",Complaint,Medium,Complaint_9
+"Hello, Can I shorten my stay. Can you assist me",Reservation,Medium,Reservation_7
+"Hello, Does the apartment have a balcony. Thank you",General Inquiry,Low,General Inquiry_6
+"Hi, Is there a supermarket nearby. Please help",General Inquiry,Low,General Inquiry_5
+"Hi, Can I reserve another apartment. Thank you",Reservation,Medium,Reservation_9
+What time is check-out. Can you assist me,General Inquiry,Low,General Inquiry_1
+"Hello, The towels have stains. Thank you",Cleanliness,Medium,Cleanliness_4
+"Hello, I booked the wrong dates. Thank you",Reservation,Medium,Reservation_8
+"Hi, I think there is a gas leak. Thank you",Safety,Critical,Safety_6
+"Hello, I lost the apartment keys",Access,High,Access_2
+"Good evening, Can I cancel my reservation. Thank you",Reservation,Medium,Reservation_2
+"Good evening, The bed sheets are dirty",Cleanliness,Medium,Cleanliness_1
+"Hi, I would like to change my booking dates. Please help",Reservation,Medium,Reservation_1
+"Hi, Is smoking allowed. Thank you",General Inquiry,Low,General Inquiry_8
+"Good evening, The apartment does not match the photos. Please help",Complaint,Medium,Complaint_1
+"Good morning, I lost the apartment keys. Thank you",Access,High,Access_2
+"Hi, There is smoke coming from the kitchen. Can you assist me",Safety,Critical,Safety_1
+"Good morning, The carpet has stains",Cleanliness,Medium,Cleanliness_8
+The fire alarm is going off. Thank you,Safety,Critical,Safety_2
+"Hello, The bathroom needs cleaning. Can you assist me",Cleanliness,Medium,Cleanliness_3
+"Good evening, I am unhappy with my stay",Complaint,Medium,Complaint_4
+"Hi, There are sparks coming from the socket. Please help",Safety,Critical,Safety_3
+"Hello, The bathroom needs cleaning. Thank you",Cleanliness,Medium,Cleanliness_3
+"Hello, Can I reserve another apartment. Can you assist me",Reservation,Medium,Reservation_9
+"Good evening, The entrance door is locked. Please help",Access,High,Access_7
+"Good morning, The fire alarm is going off. Thank you",Safety,Critical,Safety_2
+"Good evening, Are pets allowed. Can you assist me",General Inquiry,Low,General Inquiry_4
+"Hello, The carpet has stains. Can you assist me",Cleanliness,Medium,Cleanliness_8
+"Hi, Can I reserve another apartment",Reservation,Medium,Reservation_9
+"Hi, Is the apartment available next week. Can you assist me",Reservation,Medium,Reservation_3
+Someone is trying to break into the apartment. Can you assist me,Safety,Critical,Safety_4
+"Good morning, My payment was declined. Please help",Payment,Medium,Payment_2
+"Good evening, I lost the apartment keys. Please help",Access,High,Access_2
+"Hello, Does the building have an elevator. Thank you",General Inquiry,Low,General Inquiry_9
+"Hi, My payment was declined. Can you assist me",Payment,Medium,Payment_2
+"Hi, The carpet has stains. Please help",Cleanliness,Medium,Cleanliness_8
+"Hello, I am locked outside",Access,High,Access_4
+"Hi, I need a payment confirmation. Please help",Payment,Medium,Payment_6
+"Hello, I would like to change my booking dates. Can you assist me",Reservation,Medium,Reservation_1
+"Good evening, The carpet has stains. Can you assist me",Cleanliness,Medium,Cleanliness_8
+"Hello, The entrance door is locked. Thank you",Access,High,Access_7
+Is there a supermarket nearby. Please help,General Inquiry,Low,General Inquiry_5
+"Hello, The toilet is leaking. Thank you",Maintenance,High,Maintenance_3
+"Good evening, I cannot unlock the front door",Access,High,Access_0
+"Good morning, I cannot enter the building. Can you assist me",Access,High,Access_6
+"Hi, I am unhappy with my stay",Complaint,Medium,Complaint_4
+"Hello, The key card does not work. Please help",Access,High,Access_3
+"Good evening, Does the building have an elevator. Thank you",General Inquiry,Low,General Inquiry_9
+"Good evening, Is parking available. Can you assist me",General Inquiry,Low,General Inquiry_2
+"Good morning, The toilet is leaking",Maintenance,High,Maintenance_3
+"Hello, The amount charged is incorrect. Can you assist me",Payment,Medium,Payment_4
+"Good evening, I want to make a formal complaint. Please help",Complaint,Medium,Complaint_7
+"Hi, I want to make a formal complaint. Please help",Complaint,Medium,Complaint_7
+"Good evening, There is dust everywhere. Please help",Cleanliness,Medium,Cleanliness_2
+"Good evening, I booked the wrong dates. Thank you",Reservation,Medium,Reservation_8
+Is there a supermarket nearby. Thank you,General Inquiry,Low,General Inquiry_5
+"Good morning, I need to modify my reservation",Reservation,Medium,Reservation_6
+"Hi, I am disappointed with the service. Please help",Complaint,Medium,Complaint_0
+"Hello, The apartment was not cleaned properly. Please help",Cleanliness,Medium,Cleanliness_0
+I am unhappy with my stay. Can you assist me,Complaint,Medium,Complaint_4
+Does the apartment have a balcony. Thank you,General Inquiry,Low,General Inquiry_6
+"Hello, There is smoke coming from the kitchen. Can you assist me",Safety,Critical,Safety_1
+"Good evening, Can I shorten my stay",Reservation,Medium,Reservation_7
+"Good evening, The bed sheets are dirty. Thank you",Cleanliness,Medium,Cleanliness_1
+"Hi, Is parking available. Please help",General Inquiry,Low,General Inquiry_2
+Why was I charged an additional fee. Thank you,Payment,Medium,Payment_7
+"Good evening, The toilet is leaking. Please help",Maintenance,High,Maintenance_3
+When will I receive my refund,Payment,Medium,Payment_3
+"Hi, There is a fire in the building. Thank you",Safety,Critical,Safety_8
+"Hello, What is the Wi-Fi password",General Inquiry,Low,General Inquiry_3
+"Good morning, The heating is not working. Please help",Maintenance,High,Maintenance_0
+The quality of the accommodation is poor. Thank you,Complaint,Medium,Complaint_9
+"Good morning, The towels have stains. Can you assist me",Cleanliness,Medium,Cleanliness_4
+"Hello, The towels have stains",Cleanliness,Medium,Cleanliness_4
+"Hello, The entrance door is locked",Access,High,Access_7
+"Good evening, Can you explain the total price. Please help",Payment,Medium,Payment_9
+"Hi, There is smoke coming from the kitchen. Thank you",Safety,Critical,Safety_1
+"Hello, I want to make a formal complaint",Complaint,Medium,Complaint_7
+"Hello, The air conditioner is broken. Please help",Maintenance,High,Maintenance_2
+"Good evening, The key card does not work. Can you assist me",Access,High,Access_3
+"Good evening, Is parking available. Thank you",General Inquiry,Low,General Inquiry_2
+"Good morning, Is the apartment available next week. Please help",Reservation,Medium,Reservation_3
+"Hello, The access code is not working. Thank you",Access,High,Access_1
+"Hello, Is smoking allowed. Can you assist me",General Inquiry,Low,General Inquiry_8
+"Good evening, The apartment was not cleaned properly. Thank you",Cleanliness,Medium,Cleanliness_0
+"Good evening, I was charged twice. Can you assist me",Payment,Medium,Payment_0
+"Good evening, The internet connection keeps dropping. Can you assist me",Maintenance,High,Maintenance_7
+"Good morning, The dishes were not washed",Cleanliness,Medium,Cleanliness_7
+"Good evening, What time is check-in",General Inquiry,Low,General Inquiry_0
+"Hi, The internet connection keeps dropping. Can you assist me",Maintenance,High,Maintenance_7
+"Good morning, Is there a supermarket nearby. Can you assist me",General Inquiry,Low,General Inquiry_5
+"Good morning, My payment was declined. Can you assist me",Payment,Medium,Payment_2
+"Good evening, The customer service was unhelpful. Thank you",Complaint,Medium,Complaint_3
+"Good evening, I would like to change my booking dates. Thank you",Reservation,Medium,Reservation_1
+"Hi, Can I book an additional night. Can you assist me",Reservation,Medium,Reservation_5
+"Good evening, The provided PIN is incorrect. Can you assist me",Access,High,Access_9
+"Hi, The carpet has stains. Can you assist me",Cleanliness,Medium,Cleanliness_8
+The customer service was unhelpful. Thank you,Complaint,Medium,Complaint_3
+"Hi, Can I cancel my reservation. Thank you",Reservation,Medium,Reservation_2
+"Hello, My security deposit has not been returned. Thank you",Payment,Medium,Payment_8
+Is smoking allowed. Thank you,General Inquiry,Low,General Inquiry_8
+"Hi, The neighbors are very noisy. Thank you",Complaint,Medium,Complaint_2
+"Hello, Can I reserve another apartment",Reservation,Medium,Reservation_9
+"Hi, The bathroom light is broken. Thank you",Maintenance,High,Maintenance_9
+"Good evening, The apartment does not match the photos. Can you assist me",Complaint,Medium,Complaint_1
+Can I pay by credit card. Thank you,Payment,Medium,Payment_5
+"Hello, What is the Wi-Fi password. Can you assist me",General Inquiry,Low,General Inquiry_3
+There is smoke coming from the kitchen,Safety,Critical,Safety_1
+"Good morning, There is rubbish in the kitchen",Cleanliness,Medium,Cleanliness_5
+I want to make a formal complaint. Can you assist me,Complaint,Medium,Complaint_7
+"Good evening, The bathroom light is broken. Please help",Maintenance,High,Maintenance_9
+"Good evening, Can I book an additional night. Please help",Reservation,Medium,Reservation_5
+"Hello, I need a payment confirmation. Please help",Payment,Medium,Payment_6
+"Good evening, The staff was rude",Complaint,Medium,Complaint_8
+"Good morning, What time is check-in. Thank you",General Inquiry,Low,General Inquiry_0
+"Good morning, My payment was declined",Payment,Medium,Payment_2
+"Hi, I cannot unlock the front door. Can you assist me",Access,High,Access_0
+There are sparks coming from the socket. Can you assist me,Safety,Critical,Safety_3
+"Hello, There is no hot water. Thank you",Maintenance,High,Maintenance_1
+"Good evening, The toilet is leaking. Thank you",Maintenance,High,Maintenance_3
+"Good morning, The internet connection keeps dropping. Can you assist me",Maintenance,High,Maintenance_7
+"Hi, The quality of the accommodation is poor. Please help",Complaint,Medium,Complaint_9
+"Good evening, The heating is not working. Thank you",Maintenance,High,Maintenance_0
+"Hello, There is no hot water",Maintenance,High,Maintenance_1
+"Hi, Are pets allowed. Please help",General Inquiry,Low,General Inquiry_4
+"Good morning, I am disappointed with the service. Please help",Complaint,Medium,Complaint_0
+The floor is dirty. Can you assist me,Cleanliness,Medium,Cleanliness_6
+"Good evening, The electrical outlet is burning",Safety,Critical,Safety_7
+"Hi, There is rubbish in the kitchen. Please help",Cleanliness,Medium,Cleanliness_5
+"Good morning, I want to add another guest. Can you assist me",Reservation,Medium,Reservation_4
+"Good evening, Can I book an additional night. Can you assist me",Reservation,Medium,Reservation_5
+"Hello, I am unhappy with my stay",Complaint,Medium,Complaint_4
+"Good evening, The quality of the accommodation is poor. Thank you",Complaint,Medium,Complaint_9
+Someone is trying to break into the apartment. Please help,Safety,Critical,Safety_4
+"Good morning, The internet connection keeps dropping. Thank you",Maintenance,High,Maintenance_7
+"Good morning, Can I pay by credit card. Please help",Payment,Medium,Payment_5
+"Good morning, Is parking available. Please help",General Inquiry,Low,General Inquiry_2
+The entrance door is locked. Can you assist me,Access,High,Access_7
+"Good evening, The internet connection keeps dropping",Maintenance,High,Maintenance_7
+The refrigerator is not cooling,Maintenance,High,Maintenance_4
+"Hello, The bathroom light is broken. Thank you",Maintenance,High,Maintenance_9
+"Good evening, The electrical outlet is burning. Please help",Safety,Critical,Safety_7
+Can I pay by credit card,Payment,Medium,Payment_5
+The dishwasher is not working. Please help,Maintenance,High,Maintenance_8
+"Hi, The refrigerator is not cooling. Thank you",Maintenance,High,Maintenance_4
+"Good morning, Can you explain the total price",Payment,Medium,Payment_9
+"Hello, The dishwasher is not working. Can you assist me",Maintenance,High,Maintenance_8
+"Hello, The washing machine does not work. Please help",Maintenance,High,Maintenance_5
+"Hi, The shower is blocked. Please help",Maintenance,High,Maintenance_6
+I need a payment confirmation. Thank you,Payment,Medium,Payment_6
+"Good morning, My security deposit has not been returned",Payment,Medium,Payment_8
+"Hello, I cannot enter the building. Thank you",Access,High,Access_6
+"Good morning, Can I pay by credit card. Thank you",Payment,Medium,Payment_5
+"Good morning, When will I receive my refund. Thank you",Payment,Medium,Payment_3
+"Good morning, I would like to change my booking dates. Thank you",Reservation,Medium,Reservation_1
+"Hello, Can I pay by credit card. Please help",Payment,Medium,Payment_5
+"Hi, There is dust everywhere. Thank you",Cleanliness,Medium,Cleanliness_2
+"Hi, Can I cancel my reservation",Reservation,Medium,Reservation_2
+"Good morning, The key card does not work. Thank you",Access,High,Access_3
+"Good morning, I need a payment confirmation. Please help",Payment,Medium,Payment_6
+"Hi, I lost the apartment keys",Access,High,Access_2
+"Hi, The washing machine does not work. Please help",Maintenance,High,Maintenance_5
+"Good evening, The customer service was unhelpful. Can you assist me",Complaint,Medium,Complaint_3
+"Hi, Why was I charged an additional fee. Can you assist me",Payment,Medium,Payment_7
+My key is stuck in the lock,Access,High,Access_8
+"Hi, The air conditioner is broken",Maintenance,High,Maintenance_2
+"Hi, When will I receive my refund. Please help",Payment,Medium,Payment_3
+"Good evening, I cannot unlock the front door. Please help",Access,High,Access_0
+"Hi, I smell gas in the apartment. Can you assist me",Safety,Critical,Safety_0
+The smart lock is not responding. Please help,Access,High,Access_5
+"Good evening, The refrigerator is not cooling. Can you assist me",Maintenance,High,Maintenance_4
+"Hello, The staff was rude. Can you assist me",Complaint,Medium,Complaint_8
+"Good morning, Can I extend my reservation",Reservation,Medium,Reservation_0
+"Hello, The apartment smells unpleasant. Please help",Cleanliness,Medium,Cleanliness_9
+"Good evening, The provided PIN is incorrect. Please help",Access,High,Access_9
+"Hi, My payment was declined",Payment,Medium,Payment_2
+"Good morning, I need a payment confirmation",Payment,Medium,Payment_6
+"Hi, The electrical outlet is burning. Thank you",Safety,Critical,Safety_7
+"Good morning, The quality of the accommodation is poor",Complaint,Medium,Complaint_9
+Is there a supermarket nearby. Can you assist me,General Inquiry,Low,General Inquiry_5
+"Good morning, Someone is trying to break into the apartment. Please help",Safety,Critical,Safety_4
+What time is check-in. Thank you,General Inquiry,Low,General Inquiry_0
+The smart lock is not responding. Thank you,Access,High,Access_5
+"Good evening, What time is check-in. Please help",General Inquiry,Low,General Inquiry_0
+"Good morning, Is there a supermarket nearby. Please help",General Inquiry,Low,General Inquiry_5
+"Good morning, The bed sheets are dirty. Can you assist me",Cleanliness,Medium,Cleanliness_1
+"Good evening, Does the apartment have a balcony",General Inquiry,Low,General Inquiry_6
+What time is check-out. Thank you,General Inquiry,Low,General Inquiry_1
+"Hello, The towels have stains. Please help",Cleanliness,Medium,Cleanliness_4
+"Good morning, Can I cancel my reservation. Can you assist me",Reservation,Medium,Reservation_2
+The bathroom light is broken. Thank you,Maintenance,High,Maintenance_9
+"Good morning, There is a fire in the building. Thank you",Safety,Critical,Safety_8
+"Hello, The entrance door is locked. Can you assist me",Access,High,Access_7
+"Hi, My security deposit has not been returned. Thank you",Payment,Medium,Payment_8
+"Hello, Can I cancel my reservation. Please help",Reservation,Medium,Reservation_2
+The apartment did not meet my expectations. Please help,Complaint,Medium,Complaint_5
+"Hello, Can I pay by credit card. Thank you",Payment,Medium,Payment_5
+"Good morning, Can I reserve another apartment",Reservation,Medium,Reservation_9
+"Good morning, Why was I charged an additional fee",Payment,Medium,Payment_7
+"Good evening, There is dust everywhere. Can you assist me",Cleanliness,Medium,Cleanliness_2
+"Good evening, I booked the wrong dates. Can you assist me",Reservation,Medium,Reservation_8
+"Good morning, I booked the wrong dates",Reservation,Medium,Reservation_8
+"Hello, The bathroom light is broken. Can you assist me",Maintenance,High,Maintenance_9
+The bed sheets are dirty. Please help,Cleanliness,Medium,Cleanliness_1
+I smell gas in the apartment,Safety,Critical,Safety_0
+"Hi, Can I receive an invoice. Can you assist me",Payment,Medium,Payment_1
+"Good evening, The apartment was not cleaned properly",Cleanliness,Medium,Cleanliness_0
+"Good evening, The entrance door is locked",Access,High,Access_7
+"Good evening, I am unhappy with my stay. Please help",Complaint,Medium,Complaint_4
+When will I receive my refund. Thank you,Payment,Medium,Payment_3
+"Hello, The description was misleading. Thank you",Complaint,Medium,Complaint_6
+The key card does not work,Access,High,Access_3
+"Hello, The apartment was not cleaned properly. Thank you",Cleanliness,Medium,Cleanliness_0
+"Hi, The description was misleading. Thank you",Complaint,Medium,Complaint_6
+"Hi, The bathroom needs cleaning",Cleanliness,Medium,Cleanliness_3
+"Good evening, Can I receive an invoice",Payment,Medium,Payment_1
+"Good morning, The bed sheets are dirty. Thank you",Cleanliness,Medium,Cleanliness_1
+"Good evening, I would like to change my booking dates. Please help",Reservation,Medium,Reservation_1
+"Good morning, The apartment was not cleaned properly. Can you assist me",Cleanliness,Medium,Cleanliness_0
+Where is the nearest restaurant. Please help,General Inquiry,Low,General Inquiry_7
+I need to modify my reservation. Please help,Reservation,Medium,Reservation_6
+"Good evening, I want to make a formal complaint",Complaint,Medium,Complaint_7
+The electrical outlet is burning. Can you assist me,Safety,Critical,Safety_7
+The amount charged is incorrect. Can you assist me,Payment,Medium,Payment_4
+"Hello, The dishes were not washed. Thank you",Cleanliness,Medium,Cleanliness_7
+The heating is not working. Can you assist me,Maintenance,High,Maintenance_0
+Can I book an additional night. Please help,Reservation,Medium,Reservation_5
+"Hello, Is the apartment available next week",Reservation,Medium,Reservation_3
+I smell gas in the apartment. Can you assist me,Safety,Critical,Safety_0
+I need to modify my reservation. Thank you,Reservation,Medium,Reservation_6
+"Good evening, Can I reserve another apartment. Please help",Reservation,Medium,Reservation_9
+The shower is blocked. Thank you,Maintenance,High,Maintenance_6
+"Hello, The description was misleading",Complaint,Medium,Complaint_6
+"Hi, Is parking available. Thank you",General Inquiry,Low,General Inquiry_2
+"Good evening, Does the apartment have a balcony. Can you assist me",General Inquiry,Low,General Inquiry_6
+"Hello, Can I cancel my reservation. Can you assist me",Reservation,Medium,Reservation_2
+"Good morning, The amount charged is incorrect. Thank you",Payment,Medium,Payment_4
+I am unhappy with my stay. Thank you,Complaint,Medium,Complaint_4
+"Hello, There is rubbish in the kitchen. Can you assist me",Cleanliness,Medium,Cleanliness_5
+"Hi, The amount charged is incorrect. Thank you",Payment,Medium,Payment_4
+The access code is not working. Please help,Access,High,Access_1
+"Good evening, There are sparks coming from the socket. Please help",Safety,Critical,Safety_3
+"Good morning, The apartment does not match the photos. Thank you",Complaint,Medium,Complaint_1
+"Hello, What time is check-out. Please help",General Inquiry,Low,General Inquiry_1
+"Good morning, The neighbors are very noisy",Complaint,Medium,Complaint_2
+"Good morning, I am disappointed with the service. Can you assist me",Complaint,Medium,Complaint_0
+"Good evening, The fire alarm is going off",Safety,Critical,Safety_2
+"Good evening, The bathroom needs cleaning. Please help",Cleanliness,Medium,Cleanliness_3
+"Good morning, The description was misleading",Complaint,Medium,Complaint_6
+"Good evening, I was charged twice. Please help",Payment,Medium,Payment_0
+What is the Wi-Fi password. Thank you,General Inquiry,Low,General Inquiry_3
+"Good evening, There is rubbish in the kitchen. Can you assist me",Cleanliness,Medium,Cleanliness_5
+"Hi, The dishwasher is not working. Can you assist me",Maintenance,High,Maintenance_8
+"Hi, Does the apartment have a balcony. Can you assist me",General Inquiry,Low,General Inquiry_6
+"Good evening, The apartment did not meet my expectations. Please help",Complaint,Medium,Complaint_5
+"Good morning, The bathroom needs cleaning",Cleanliness,Medium,Cleanliness_3
+"Good evening, I was charged twice",Payment,Medium,Payment_0
+"Good morning, The provided PIN is incorrect. Can you assist me",Access,High,Access_9
+"Hi, The fire alarm is going off",Safety,Critical,Safety_2
+"Good evening, The air conditioner is broken",Maintenance,High,Maintenance_2
+"Hi, Does the apartment have a balcony",General Inquiry,Low,General Inquiry_6
+"Hello, The bed sheets are dirty. Thank you",Cleanliness,Medium,Cleanliness_1
+"Good evening, There is rubbish in the kitchen",Cleanliness,Medium,Cleanliness_5
+Why was I charged an additional fee. Please help,Payment,Medium,Payment_7
+"Hi, The heating is not working",Maintenance,High,Maintenance_0
+"Good morning, The air conditioner is broken. Can you assist me",Maintenance,High,Maintenance_2
+My security deposit has not been returned. Can you assist me,Payment,Medium,Payment_8
+"Good evening, There are sparks coming from the socket. Can you assist me",Safety,Critical,Safety_3
+The apartment smells unpleasant. Can you assist me,Cleanliness,Medium,Cleanliness_9
+The access code is not working. Thank you,Access,High,Access_1
+Is smoking allowed. Please help,General Inquiry,Low,General Inquiry_8
+"Good morning, Is there a supermarket nearby",General Inquiry,Low,General Inquiry_5
+"Hi, The washing machine does not work",Maintenance,High,Maintenance_5
+My payment was declined. Can you assist me,Payment,Medium,Payment_2
+The towels have stains,Cleanliness,Medium,Cleanliness_4
+"Hello, My key is stuck in the lock. Can you assist me",Access,High,Access_8
+"Hi, The fire alarm is going off. Please help",Safety,Critical,Safety_2
+"Hello, My payment was declined",Payment,Medium,Payment_2
+My key is stuck in the lock. Please help,Access,High,Access_8
+"Good morning, I cannot enter the building",Access,High,Access_6
+"Hello, The apartment did not meet my expectations. Can you assist me",Complaint,Medium,Complaint_5
+"Good evening, The smart lock is not responding",Access,High,Access_5
+"Hello, The apartment did not meet my expectations. Thank you",Complaint,Medium,Complaint_5
+"Hello, Can I shorten my stay. Please help",Reservation,Medium,Reservation_7
+"Hello, The floor is dirty",Cleanliness,Medium,Cleanliness_6
+"Hi, I cannot unlock the front door. Please help",Access,High,Access_0
+"Good evening, What is the Wi-Fi password. Thank you",General Inquiry,Low,General Inquiry_3
+"Hi, There is no hot water. Please help",Maintenance,High,Maintenance_1
+"Good morning, The floor is dirty",Cleanliness,Medium,Cleanliness_6
+"Good evening, The neighbors are very noisy. Can you assist me",Complaint,Medium,Complaint_2
+"Hello, The dishes were not washed. Please help",Cleanliness,Medium,Cleanliness_7
+"Hi, The bed sheets are dirty. Can you assist me",Cleanliness,Medium,Cleanliness_1
+"Hello, Someone is trying to break into the apartment. Thank you",Safety,Critical,Safety_4
+The key card does not work. Thank you,Access,High,Access_3
+The amount charged is incorrect,Payment,Medium,Payment_4
+The smart lock is not responding. Can you assist me,Access,High,Access_5
+"Hi, I need to modify my reservation. Can you assist me",Reservation,Medium,Reservation_6
+"Hi, The apartment does not match the photos",Complaint,Medium,Complaint_1
+"Good morning, There are sparks coming from the socket. Thank you",Safety,Critical,Safety_3
+"Good evening, Can I book an additional night. Thank you",Reservation,Medium,Reservation_5
+"Hello, The smart lock is not responding. Thank you",Access,High,Access_5
+"Good morning, The apartment did not meet my expectations. Can you assist me",Complaint,Medium,Complaint_5
+"Hello, What time is check-in. Can you assist me",General Inquiry,Low,General Inquiry_0
+The neighbors are very noisy. Thank you,Complaint,Medium,Complaint_2
+"Hi, Can I shorten my stay",Reservation,Medium,Reservation_7
+"Good morning, When will I receive my refund. Can you assist me",Payment,Medium,Payment_3
+"Hi, I need to modify my reservation. Thank you",Reservation,Medium,Reservation_6
+"Hello, Can I pay by credit card",Payment,Medium,Payment_5
+"Good morning, What time is check-in. Can you assist me",General Inquiry,Low,General Inquiry_0
+"Good evening, The shower is blocked",Maintenance,High,Maintenance_6
+"Hello, The key card does not work. Can you assist me",Access,High,Access_3
+The towels have stains. Can you assist me,Cleanliness,Medium,Cleanliness_4
+"Hello, I smell gas in the apartment. Can you assist me",Safety,Critical,Safety_0
+"Hi, Someone is trying to break into the apartment. Please help",Safety,Critical,Safety_4
+"Hello, The dishwasher is not working. Please help",Maintenance,High,Maintenance_8
+"Good evening, The description was misleading",Complaint,Medium,Complaint_6
+"Good morning, Where is the nearest restaurant. Thank you",General Inquiry,Low,General Inquiry_7
+"Hello, There is a strong burning smell",Safety,Critical,Safety_5
+"Hello, Is parking available",General Inquiry,Low,General Inquiry_2
+"Good evening, Are pets allowed. Thank you",General Inquiry,Low,General Inquiry_4
+"Good morning, I would like to change my booking dates. Can you assist me",Reservation,Medium,Reservation_1
+The internet connection keeps dropping,Maintenance,High,Maintenance_7
+"Good evening, The heating is not working",Maintenance,High,Maintenance_0
+There is rubbish in the kitchen. Please help,Cleanliness,Medium,Cleanliness_5
+"Hi, There is no hot water. Can you assist me",Maintenance,High,Maintenance_1
+"Good evening, The dishwasher is not working. Thank you",Maintenance,High,Maintenance_8
+"Good evening, The internet connection keeps dropping. Thank you",Maintenance,High,Maintenance_7
+"Good evening, Where is the nearest restaurant. Thank you",General Inquiry,Low,General Inquiry_7
+Is parking available. Can you assist me,General Inquiry,Low,General Inquiry_2
+"Good evening, I cannot unlock the front door. Can you assist me",Access,High,Access_0
+"Good evening, The access code is not working",Access,High,Access_1
+"Hello, Where is the nearest restaurant. Can you assist me",General Inquiry,Low,General Inquiry_7
+"Good morning, The key card does not work. Can you assist me",Access,High,Access_3
+"Good morning, I cannot unlock the front door",Access,High,Access_0
+"Good morning, The apartment was not cleaned properly. Thank you",Cleanliness,Medium,Cleanliness_0
+"Good morning, I need to modify my reservation. Can you assist me",Reservation,Medium,Reservation_6
+"Good evening, I smell gas in the apartment",Safety,Critical,Safety_0
+"Hello, Is parking available. Thank you",General Inquiry,Low,General Inquiry_2
+"Good evening, The apartment was not cleaned properly. Can you assist me",Cleanliness,Medium,Cleanliness_0
+"Good morning, Can I book an additional night",Reservation,Medium,Reservation_5
+"Good evening, The staff was rude. Thank you",Complaint,Medium,Complaint_8
+"Hi, What time is check-out. Can you assist me",General Inquiry,Low,General Inquiry_1
+The bathroom light is broken. Can you assist me,Maintenance,High,Maintenance_9
+"Good evening, The dishes were not washed",Cleanliness,Medium,Cleanliness_7
+The washing machine does not work,Maintenance,High,Maintenance_5
+"Hi, The customer service was unhelpful. Thank you",Complaint,Medium,Complaint_3
+"Good morning, There is rubbish in the kitchen. Please help",Cleanliness,Medium,Cleanliness_5
+"Hi, The key card does not work. Can you assist me",Access,High,Access_3
+"Hi, The neighbors are very noisy",Complaint,Medium,Complaint_2
+"Good evening, I would like to change my booking dates",Reservation,Medium,Reservation_1
+"Good evening, There is no hot water",Maintenance,High,Maintenance_1
+Can I book an additional night. Thank you,Reservation,Medium,Reservation_5
+"Hi, The electrical outlet is burning. Please help",Safety,Critical,Safety_7
+"Hello, I cannot unlock the front door",Access,High,Access_0
+"Good morning, Can I shorten my stay. Thank you",Reservation,Medium,Reservation_7
+"Good evening, I need a payment confirmation. Please help",Payment,Medium,Payment_6
+"Good evening, I smell gas in the apartment. Can you assist me",Safety,Critical,Safety_0
+"Hi, The electrical outlet is burning",Safety,Critical,Safety_7
+"Good morning, The neighbors are very noisy. Thank you",Complaint,Medium,Complaint_2
+"Good evening, I need a payment confirmation",Payment,Medium,Payment_6
+"Good morning, The apartment was not cleaned properly. Please help",Cleanliness,Medium,Cleanliness_0
+"Hi, The key card does not work",Access,High,Access_3
+"Good evening, What is the Wi-Fi password. Please help",General Inquiry,Low,General Inquiry_3
+"Good morning, I am unhappy with my stay. Can you assist me",Complaint,Medium,Complaint_4
+"Hi, The refrigerator is not cooling",Maintenance,High,Maintenance_4
+There is dust everywhere. Can you assist me,Cleanliness,Medium,Cleanliness_2
+"Good evening, The heating is not working. Please help",Maintenance,High,Maintenance_0
+"Good morning, The shower is blocked. Please help",Maintenance,High,Maintenance_6
+"Hello, There is dust everywhere. Can you assist me",Cleanliness,Medium,Cleanliness_2
+"Hi, Is the apartment available next week. Please help",Reservation,Medium,Reservation_3
+"Good evening, Can I shorten my stay. Thank you",Reservation,Medium,Reservation_7
+"Good morning, Is smoking allowed. Thank you",General Inquiry,Low,General Inquiry_8
+"Good evening, My payment was declined. Please help",Payment,Medium,Payment_2
+"Hello, There is a fire in the building. Can you assist me",Safety,Critical,Safety_8
+Someone is trying to break into the apartment. Thank you,Safety,Critical,Safety_4
+"Good evening, I am disappointed with the service. Thank you",Complaint,Medium,Complaint_0
+"Hello, Can I reserve another apartment. Thank you",Reservation,Medium,Reservation_9
+"Hello, The washing machine does not work",Maintenance,High,Maintenance_5
+"Hello, I booked the wrong dates. Please help",Reservation,Medium,Reservation_8
+"Hello, I lost the apartment keys. Thank you",Access,High,Access_2
+"Hello, Can I receive an invoice. Please help",Payment,Medium,Payment_1
+The refrigerator is not cooling. Thank you,Maintenance,High,Maintenance_4
+"Good evening, I think there is a gas leak. Can you assist me",Safety,Critical,Safety_6
+"Good evening, I am disappointed with the service. Please help",Complaint,Medium,Complaint_0
+The electrical outlet is burning,Safety,Critical,Safety_7
+The provided PIN is incorrect,Access,High,Access_9
+"Hello, There is a fire in the building",Safety,Critical,Safety_8
+Can I cancel my reservation,Reservation,Medium,Reservation_2
+"Good evening, There is a strong burning smell",Safety,Critical,Safety_5
+I cannot enter the building. Please help,Access,High,Access_6
+"Hello, I want to add another guest. Can you assist me",Reservation,Medium,Reservation_4
+"Hi, I would like to change my booking dates. Thank you",Reservation,Medium,Reservation_1
+"Good evening, My security deposit has not been returned",Payment,Medium,Payment_8
+"Good evening, Can I reserve another apartment",Reservation,Medium,Reservation_9
+There is a strong burning smell. Please help,Safety,Critical,Safety_5
+"Good evening, There is a strong burning smell. Thank you",Safety,Critical,Safety_5
+There is dust everywhere. Please help,Cleanliness,Medium,Cleanliness_2
+"Good evening, The staff was rude. Can you assist me",Complaint,Medium,Complaint_8
+"Hi, Can I book an additional night. Please help",Reservation,Medium,Reservation_5
+"Hello, Can I reserve another apartment. Please help",Reservation,Medium,Reservation_9
+"Good evening, There is a strong burning smell. Can you assist me",Safety,Critical,Safety_5
+"Hello, The air conditioner is broken. Thank you",Maintenance,High,Maintenance_2
+"Hello, The apartment was not cleaned properly. Can you assist me",Cleanliness,Medium,Cleanliness_0
+"Hi, The provided PIN is incorrect",Access,High,Access_9
+"Good evening, The smart lock is not responding. Thank you",Access,High,Access_5
+"Good evening, Can you explain the total price",Payment,Medium,Payment_9
+"Good evening, I need to modify my reservation. Please help",Reservation,Medium,Reservation_6
+"Hello, The quality of the accommodation is poor. Please help",Complaint,Medium,Complaint_9
+"Hello, The bathroom light is broken",Maintenance,High,Maintenance_9
+"Hi, I need a payment confirmation. Can you assist me",Payment,Medium,Payment_6
+The internet connection keeps dropping. Can you assist me,Maintenance,High,Maintenance_7
+"Good evening, The apartment smells unpleasant. Can you assist me",Cleanliness,Medium,Cleanliness_9
+"Hello, I smell gas in the apartment",Safety,Critical,Safety_0
+"Good evening, The carpet has stains",Cleanliness,Medium,Cleanliness_8
+"Good evening, I cannot enter the building. Thank you",Access,High,Access_6
+The staff was rude,Complaint,Medium,Complaint_8
+"Hi, Are pets allowed",General Inquiry,Low,General Inquiry_4
+"Good evening, There is no hot water. Thank you",Maintenance,High,Maintenance_1
+"Hello, Can you explain the total price. Thank you",Payment,Medium,Payment_9
+Is parking available. Thank you,General Inquiry,Low,General Inquiry_2
+"Good morning, Can I receive an invoice",Payment,Medium,Payment_1
+The entrance door is locked,Access,High,Access_7
+"Hello, The refrigerator is not cooling",Maintenance,High,Maintenance_4
+Does the building have an elevator. Thank you,General Inquiry,Low,General Inquiry_9
+"Hi, There is smoke coming from the kitchen. Please help",Safety,Critical,Safety_1
+"Hello, Can I book an additional night. Can you assist me",Reservation,Medium,Reservation_5
+There is a strong burning smell. Can you assist me,Safety,Critical,Safety_5
+I cannot unlock the front door,Access,High,Access_0
+"Hello, I need to modify my reservation. Can you assist me",Reservation,Medium,Reservation_6
+"Hello, Can I pay by credit card. Can you assist me",Payment,Medium,Payment_5
+"Good morning, The electrical outlet is burning. Please help",Safety,Critical,Safety_7
+"Hi, The washing machine does not work. Can you assist me",Maintenance,High,Maintenance_5
+"Hello, Why was I charged an additional fee. Can you assist me",Payment,Medium,Payment_7
+"Good morning, I want to make a formal complaint",Complaint,Medium,Complaint_7
+"Good morning, My key is stuck in the lock. Can you assist me",Access,High,Access_8
+"Good morning, Is parking available",General Inquiry,Low,General Inquiry_2
+"Hello, I am locked outside. Can you assist me",Access,High,Access_4
+"Good evening, Can I pay by credit card. Please help",Payment,Medium,Payment_5
+Where is the nearest restaurant. Can you assist me,General Inquiry,Low,General Inquiry_7
+I want to make a formal complaint. Thank you,Complaint,Medium,Complaint_7
+"Good morning, The provided PIN is incorrect",Access,High,Access_9
+"Hi, The washing machine does not work. Thank you",Maintenance,High,Maintenance_5
+The access code is not working. Can you assist me,Access,High,Access_1
+"Good morning, The towels have stains. Please help",Cleanliness,Medium,Cleanliness_4
+"Hello, Can I receive an invoice",Payment,Medium,Payment_1
+"Hello, I think there is a gas leak",Safety,Critical,Safety_6
+I cannot unlock the front door. Thank you,Access,High,Access_0
+The description was misleading. Can you assist me,Complaint,Medium,Complaint_6
+"Hi, There is a strong burning smell. Please help",Safety,Critical,Safety_5
+"Good evening, Why was I charged an additional fee",Payment,Medium,Payment_7
+My payment was declined. Thank you,Payment,Medium,Payment_2
+"Hello, When will I receive my refund. Can you assist me",Payment,Medium,Payment_3
+"Hello, The floor is dirty. Thank you",Cleanliness,Medium,Cleanliness_6
+The amount charged is incorrect. Please help,Payment,Medium,Payment_4
+"Hi, Where is the nearest restaurant. Can you assist me",General Inquiry,Low,General Inquiry_7
+"Good morning, I feel unsafe inside the apartment. Thank you",Safety,Critical,Safety_9
+"Hi, The provided PIN is incorrect. Thank you",Access,High,Access_9
+"Good morning, Can I receive an invoice. Thank you",Payment,Medium,Payment_1
+"Hello, I want to make a formal complaint. Thank you",Complaint,Medium,Complaint_7
+"Good evening, The refrigerator is not cooling. Thank you",Maintenance,High,Maintenance_4
+"Hi, My security deposit has not been returned",Payment,Medium,Payment_8
+Can I reserve another apartment,Reservation,Medium,Reservation_9
+"Hi, I booked the wrong dates. Thank you",Reservation,Medium,Reservation_8
+"Hi, The key card does not work. Please help",Access,High,Access_3
+"Hello, The quality of the accommodation is poor",Complaint,Medium,Complaint_9
+"Good evening, There is no hot water. Please help",Maintenance,High,Maintenance_1
+"Good morning, Can you explain the total price. Please help",Payment,Medium,Payment_9
+"Hi, The dishwasher is not working. Please help",Maintenance,High,Maintenance_8
+"Hello, The refrigerator is not cooling. Can you assist me",Maintenance,High,Maintenance_4
+"Good morning, Can I cancel my reservation",Reservation,Medium,Reservation_2
+The staff was rude. Please help,Complaint,Medium,Complaint_8
+"Good evening, The bathroom needs cleaning",Cleanliness,Medium,Cleanliness_3
+"Hello, There are sparks coming from the socket",Safety,Critical,Safety_3
+"Good evening, I think there is a gas leak. Please help",Safety,Critical,Safety_6
+"Hi, The toilet is leaking",Maintenance,High,Maintenance_3
+I think there is a gas leak,Safety,Critical,Safety_6
+"Good morning, I am unhappy with my stay",Complaint,Medium,Complaint_4
+"Hello, The electrical outlet is burning. Thank you",Safety,Critical,Safety_7
+"Good morning, I smell gas in the apartment. Please help",Safety,Critical,Safety_0
+"Hi, Is smoking allowed",General Inquiry,Low,General Inquiry_8
+"Hello, I am disappointed with the service. Thank you",Complaint,Medium,Complaint_0
+"Hi, The toilet is leaking. Can you assist me",Maintenance,High,Maintenance_3
+"Good morning, I need to modify my reservation. Please help",Reservation,Medium,Reservation_6
+"Hello, I am disappointed with the service",Complaint,Medium,Complaint_0
+The fire alarm is going off. Can you assist me,Safety,Critical,Safety_2
+"Good morning, The towels have stains",Cleanliness,Medium,Cleanliness_4
+"Hi, I think there is a gas leak. Can you assist me",Safety,Critical,Safety_6
+The toilet is leaking,Maintenance,High,Maintenance_3
+"Hello, The washing machine does not work. Can you assist me",Maintenance,High,Maintenance_5
+"Hello, I lost the apartment keys. Can you assist me",Access,High,Access_2
+"Hello, I need a payment confirmation",Payment,Medium,Payment_6
+"Good evening, Can I cancel my reservation. Can you assist me",Reservation,Medium,Reservation_2
+"Good evening, The amount charged is incorrect. Thank you",Payment,Medium,Payment_4
+"Hello, The carpet has stains",Cleanliness,Medium,Cleanliness_8
+"Good morning, Is smoking allowed",General Inquiry,Low,General Inquiry_8
+"Good morning, The staff was rude. Can you assist me",Complaint,Medium,Complaint_8
+"Hello, What is the Wi-Fi password. Thank you",General Inquiry,Low,General Inquiry_3
+"Good evening, The bed sheets are dirty. Please help",Cleanliness,Medium,Cleanliness_1
+"Hi, The heating is not working. Can you assist me",Maintenance,High,Maintenance_0
+"Good morning, What time is check-in. Please help",General Inquiry,Low,General Inquiry_0
+"Good morning, There is no hot water. Thank you",Maintenance,High,Maintenance_1
+"Hello, When will I receive my refund. Please help",Payment,Medium,Payment_3
+The neighbors are very noisy. Please help,Complaint,Medium,Complaint_2
+I want to add another guest,Reservation,Medium,Reservation_4
+"Good morning, What is the Wi-Fi password. Please help",General Inquiry,Low,General Inquiry_3
+"Good evening, I cannot enter the building. Please help",Access,High,Access_6
+"Hello, I need to modify my reservation. Thank you",Reservation,Medium,Reservation_6
+"Good morning, My security deposit has not been returned. Thank you",Payment,Medium,Payment_8
+"Hi, I want to make a formal complaint. Can you assist me",Complaint,Medium,Complaint_7
+The key card does not work. Please help,Access,High,Access_3
+"Good evening, I lost the apartment keys. Thank you",Access,High,Access_2
+"Hi, I want to add another guest. Please help",Reservation,Medium,Reservation_4
+The electrical outlet is burning. Thank you,Safety,Critical,Safety_7
+"Good morning, Can you explain the total price. Can you assist me",Payment,Medium,Payment_9
+"Good morning, There is a fire in the building. Can you assist me",Safety,Critical,Safety_8
+Where is the nearest restaurant,General Inquiry,Low,General Inquiry_7
+"Hello, Are pets allowed",General Inquiry,Low,General Inquiry_4
+"Good morning, The refrigerator is not cooling. Thank you",Maintenance,High,Maintenance_4
+"Good evening, There is a strong burning smell. Please help",Safety,Critical,Safety_5
+"Hi, The refrigerator is not cooling. Please help",Maintenance,High,Maintenance_4
+"Hi, The bed sheets are dirty. Thank you",Cleanliness,Medium,Cleanliness_1
+The dishes were not washed. Can you assist me,Cleanliness,Medium,Cleanliness_7
+"Hi, The access code is not working. Thank you",Access,High,Access_1
+"Good evening, There is smoke coming from the kitchen. Can you assist me",Safety,Critical,Safety_1
+Can I extend my reservation,Reservation,Medium,Reservation_0
+The bathroom needs cleaning. Can you assist me,Cleanliness,Medium,Cleanliness_3
+"Hello, The apartment does not match the photos. Please help",Complaint,Medium,Complaint_1
+I smell gas in the apartment. Thank you,Safety,Critical,Safety_0
+"Hello, I want to add another guest. Please help",Reservation,Medium,Reservation_4
+"Hello, Can I book an additional night",Reservation,Medium,Reservation_5
+"Hi, I cannot enter the building. Please help",Access,High,Access_6
+"Hello, The carpet has stains. Thank you",Cleanliness,Medium,Cleanliness_8
+"Good evening, Is parking available",General Inquiry,Low,General Inquiry_2
+"Good morning, Is smoking allowed. Please help",General Inquiry,Low,General Inquiry_8
+"Hi, Does the building have an elevator. Can you assist me",General Inquiry,Low,General Inquiry_9
+"Hello, What time is check-out. Thank you",General Inquiry,Low,General Inquiry_1
+"Hi, The apartment did not meet my expectations",Complaint,Medium,Complaint_5
+"Hi, The apartment was not cleaned properly. Can you assist me",Cleanliness,Medium,Cleanliness_0
+I am unhappy with my stay,Complaint,Medium,Complaint_4
+"Good evening, I cannot unlock the front door. Thank you",Access,High,Access_0
+"Good evening, I would like to change my booking dates. Can you assist me",Reservation,Medium,Reservation_1
+"Hello, My key is stuck in the lock. Thank you",Access,High,Access_8
+"Hello, I would like to change my booking dates. Thank you",Reservation,Medium,Reservation_1
+"Good evening, The shower is blocked. Can you assist me",Maintenance,High,Maintenance_6
+"Hello, I smell gas in the apartment. Please help",Safety,Critical,Safety_0
+"Hi, I need a payment confirmation. Thank you",Payment,Medium,Payment_6
+I cannot enter the building. Can you assist me,Access,High,Access_6
+"Hi, The amount charged is incorrect. Please help",Payment,Medium,Payment_4
+The apartment was not cleaned properly. Thank you,Cleanliness,Medium,Cleanliness_0
+"Good evening, Does the building have an elevator. Please help",General Inquiry,Low,General Inquiry_9
+"Good evening, Where is the nearest restaurant. Can you assist me",General Inquiry,Low,General Inquiry_7
+"Good morning, The apartment did not meet my expectations",Complaint,Medium,Complaint_5
+"Good morning, Is there a supermarket nearby. Thank you",General Inquiry,Low,General Inquiry_5
+"Good evening, I want to add another guest. Can you assist me",Reservation,Medium,Reservation_4
+"Good evening, The quality of the accommodation is poor",Complaint,Medium,Complaint_9
+"Good morning, The access code is not working. Please help",Access,High,Access_1
+"Good morning, Is parking available. Thank you",General Inquiry,Low,General Inquiry_2
+There is smoke coming from the kitchen. Can you assist me,Safety,Critical,Safety_1
+"Good morning, I need to modify my reservation. Thank you",Reservation,Medium,Reservation_6
+"Good morning, The washing machine does not work. Please help",Maintenance,High,Maintenance_5
+I want to add another guest. Can you assist me,Reservation,Medium,Reservation_4
+"Good evening, Why was I charged an additional fee. Please help",Payment,Medium,Payment_7
+The apartment does not match the photos,Complaint,Medium,Complaint_1
+The apartment smells unpleasant. Thank you,Cleanliness,Medium,Cleanliness_9
+"Hi, The apartment smells unpleasant",Cleanliness,Medium,Cleanliness_9
+"Hi, I think there is a gas leak. Please help",Safety,Critical,Safety_6
+The apartment does not match the photos. Thank you,Complaint,Medium,Complaint_1
+"Hello, Does the building have an elevator",General Inquiry,Low,General Inquiry_9
+"Good morning, The quality of the accommodation is poor. Thank you",Complaint,Medium,Complaint_9
+"Hello, I cannot enter the building. Can you assist me",Access,High,Access_6
+"Hello, I am unhappy with my stay. Thank you",Complaint,Medium,Complaint_4
+"Good morning, The smart lock is not responding. Thank you",Access,High,Access_5
+"Hello, The access code is not working",Access,High,Access_1
+"Good evening, Someone is trying to break into the apartment",Safety,Critical,Safety_4
+"Hello, I feel unsafe inside the apartment. Please help",Safety,Critical,Safety_9
+"Hi, Can I extend my reservation. Please help",Reservation,Medium,Reservation_0
+Can I cancel my reservation. Can you assist me,Reservation,Medium,Reservation_2
+I am locked outside. Can you assist me,Access,High,Access_4
+"Good morning, Are pets allowed. Can you assist me",General Inquiry,Low,General Inquiry_4
+The dishes were not washed. Thank you,Cleanliness,Medium,Cleanliness_7
+"Good evening, I was charged twice. Thank you",Payment,Medium,Payment_0
+"Good morning, Can I reserve another apartment. Can you assist me",Reservation,Medium,Reservation_9
+"Good evening, When will I receive my refund. Thank you",Payment,Medium,Payment_3
+"Good evening, Can I reserve another apartment. Thank you",Reservation,Medium,Reservation_9
+"Good evening, The shower is blocked. Please help",Maintenance,High,Maintenance_6
+Can I book an additional night. Can you assist me,Reservation,Medium,Reservation_5
+"Good morning, Is smoking allowed. Can you assist me",General Inquiry,Low,General Inquiry_8
+"Hello, The washing machine does not work. Thank you",Maintenance,High,Maintenance_5
+"Good morning, Does the building have an elevator",General Inquiry,Low,General Inquiry_9
+The internet connection keeps dropping. Please help,Maintenance,High,Maintenance_7
+"Good morning, I am locked outside",Access,High,Access_4
+"Good evening, I need a payment confirmation. Can you assist me",Payment,Medium,Payment_6
+"Good evening, The apartment did not meet my expectations",Complaint,Medium,Complaint_5
+"Hi, I was charged twice. Please help",Payment,Medium,Payment_0
+I would like to change my booking dates. Please help,Reservation,Medium,Reservation_1
+I want to make a formal complaint. Please help,Complaint,Medium,Complaint_7
+"Good morning, There is no hot water. Can you assist me",Maintenance,High,Maintenance_1
+"Hello, There is dust everywhere",Cleanliness,Medium,Cleanliness_2
+"Hi, What is the Wi-Fi password. Please help",General Inquiry,Low,General Inquiry_3
+I booked the wrong dates. Thank you,Reservation,Medium,Reservation_8
+"Good morning, There is no hot water",Maintenance,High,Maintenance_1
+"Good morning, I think there is a gas leak. Can you assist me",Safety,Critical,Safety_6
+"Hi, The internet connection keeps dropping",Maintenance,High,Maintenance_7
+Can I receive an invoice. Thank you,Payment,Medium,Payment_1
+"Hello, There is dust everywhere. Please help",Cleanliness,Medium,Cleanliness_2
+Does the building have an elevator. Can you assist me,General Inquiry,Low,General Inquiry_9
+"Hi, The toilet is leaking. Thank you",Maintenance,High,Maintenance_3
+"Good morning, There is a strong burning smell. Please help",Safety,Critical,Safety_5
+"Hello, The bathroom needs cleaning",Cleanliness,Medium,Cleanliness_3
+What time is check-in. Please help,General Inquiry,Low,General Inquiry_0
+"Hi, The air conditioner is broken. Thank you",Maintenance,High,Maintenance_2
+Can I shorten my stay,Reservation,Medium,Reservation_7
+"Hi, What time is check-in. Thank you",General Inquiry,Low,General Inquiry_0
+"Hi, The apartment did not meet my expectations. Please help",Complaint,Medium,Complaint_5
+"Good morning, The internet connection keeps dropping",Maintenance,High,Maintenance_7
+"Good evening, The carpet has stains. Thank you",Cleanliness,Medium,Cleanliness_8
+"Hello, Why was I charged an additional fee. Please help",Payment,Medium,Payment_7
+"Good morning, I cannot enter the building. Please help",Access,High,Access_6
+"Good morning, Does the building have an elevator. Please help",General Inquiry,Low,General Inquiry_9
+"Good morning, Are pets allowed. Thank you",General Inquiry,Low,General Inquiry_4
+"Good morning, I want to add another guest. Thank you",Reservation,Medium,Reservation_4
+"Hi, The entrance door is locked. Please help",Access,High,Access_7
+The apartment did not meet my expectations,Complaint,Medium,Complaint_5
+"Hello, The neighbors are very noisy. Can you assist me",Complaint,Medium,Complaint_2
+"Hello, The electrical outlet is burning. Please help",Safety,Critical,Safety_7
+"Hello, The description was misleading. Can you assist me",Complaint,Medium,Complaint_6
+"Good evening, The quality of the accommodation is poor. Can you assist me",Complaint,Medium,Complaint_9
+"Good evening, What time is check-out. Thank you",General Inquiry,Low,General Inquiry_1
+"Hello, The internet connection keeps dropping. Please help",Maintenance,High,Maintenance_7
+"Good morning, The staff was rude",Complaint,Medium,Complaint_8
+"Hi, There is no hot water. Thank you",Maintenance,High,Maintenance_1
+"Hello, The floor is dirty. Can you assist me",Cleanliness,Medium,Cleanliness_6
+"Good evening, The dishes were not washed. Please help",Cleanliness,Medium,Cleanliness_7
+"Good morning, I cannot enter the building. Thank you",Access,High,Access_6
+"Hello, The dishes were not washed. Can you assist me",Cleanliness,Medium,Cleanliness_7
+The apartment did not meet my expectations. Thank you,Complaint,Medium,Complaint_5
+"Hi, I need a payment confirmation",Payment,Medium,Payment_6
+"Good evening, Where is the nearest restaurant. Please help",General Inquiry,Low,General Inquiry_7
+"Good morning, Where is the nearest restaurant",General Inquiry,Low,General Inquiry_7
+"Hello, I cannot unlock the front door. Please help",Access,High,Access_0
+"Good evening, Is smoking allowed. Can you assist me",General Inquiry,Low,General Inquiry_8
+There is a fire in the building. Can you assist me,Safety,Critical,Safety_8
+"Good morning, The bathroom light is broken",Maintenance,High,Maintenance_9
+"Hello, The toilet is leaking. Please help",Maintenance,High,Maintenance_3
+"Good morning, I want to make a formal complaint. Please help",Complaint,Medium,Complaint_7
+"Good morning, Someone is trying to break into the apartment. Thank you",Safety,Critical,Safety_4
+The electrical outlet is burning. Please help,Safety,Critical,Safety_7
+Is parking available. Please help,General Inquiry,Low,General Inquiry_2
+"Good morning, The provided PIN is incorrect. Thank you",Access,High,Access_9
+Can I reserve another apartment. Please help,Reservation,Medium,Reservation_9
+The dishes were not washed,Cleanliness,Medium,Cleanliness_7
+"Hello, The customer service was unhelpful. Please help",Complaint,Medium,Complaint_3
+"Hello, I am unhappy with my stay. Can you assist me",Complaint,Medium,Complaint_4
+The apartment was not cleaned properly,Cleanliness,Medium,Cleanliness_0
+"Hi, I need to modify my reservation. Please help",Reservation,Medium,Reservation_6
+There is a fire in the building. Thank you,Safety,Critical,Safety_8
+"Good morning, The carpet has stains. Can you assist me",Cleanliness,Medium,Cleanliness_8
+"Good morning, I lost the apartment keys. Can you assist me",Access,High,Access_2
+"Good evening, I want to add another guest. Please help",Reservation,Medium,Reservation_4
+Why was I charged an additional fee,Payment,Medium,Payment_7
+"Good morning, Are pets allowed. Please help",General Inquiry,Low,General Inquiry_4
+"Hi, Someone is trying to break into the apartment",Safety,Critical,Safety_4
+The internet connection keeps dropping. Thank you,Maintenance,High,Maintenance_7
+"Good evening, The apartment does not match the photos",Complaint,Medium,Complaint_1
+"Hello, There is rubbish in the kitchen",Cleanliness,Medium,Cleanliness_5
+"Good morning, The floor is dirty. Can you assist me",Cleanliness,Medium,Cleanliness_6
+"Good evening, I feel unsafe inside the apartment. Please help",Safety,Critical,Safety_9
+"Good evening, The carpet has stains. Please help",Cleanliness,Medium,Cleanliness_8
+"Hi, I feel unsafe inside the apartment. Thank you",Safety,Critical,Safety_9
+"Hi, Does the building have an elevator. Please help",General Inquiry,Low,General Inquiry_9
+"Hi, The towels have stains. Thank you",Cleanliness,Medium,Cleanliness_4
+The air conditioner is broken,Maintenance,High,Maintenance_2
+"Good evening, The smart lock is not responding. Please help",Access,High,Access_5
+"Hello, Is smoking allowed. Thank you",General Inquiry,Low,General Inquiry_8
+"Good evening, The towels have stains",Cleanliness,Medium,Cleanliness_4
+"Hello, When will I receive my refund. Thank you",Payment,Medium,Payment_3
+"Hi, What time is check-out. Thank you",General Inquiry,Low,General Inquiry_1
+"Hello, I cannot enter the building. Please help",Access,High,Access_6
+"Good morning, Where is the nearest restaurant. Please help",General Inquiry,Low,General Inquiry_7
+"Good morning, I smell gas in the apartment. Thank you",Safety,Critical,Safety_0
+"Hi, The dishwasher is not working. Thank you",Maintenance,High,Maintenance_8
+"Hello, I am disappointed with the service. Please help",Complaint,Medium,Complaint_0
+"Good evening, Can I pay by credit card. Can you assist me",Payment,Medium,Payment_5
+"Hi, The air conditioner is broken. Can you assist me",Maintenance,High,Maintenance_2
+"Good evening, My payment was declined. Can you assist me",Payment,Medium,Payment_2
+"Hello, Does the building have an elevator. Can you assist me",General Inquiry,Low,General Inquiry_9
+"Good evening, What time is check-out",General Inquiry,Low,General Inquiry_1
+"Hi, The description was misleading. Please help",Complaint,Medium,Complaint_6
+"Hello, What is the Wi-Fi password. Please help",General Inquiry,Low,General Inquiry_3
+"Hello, The heating is not working. Can you assist me",Maintenance,High,Maintenance_0
+"Hi, Can I shorten my stay. Thank you",Reservation,Medium,Reservation_7
+"Good morning, The fire alarm is going off. Please help",Safety,Critical,Safety_2
+"Good morning, The apartment does not match the photos",Complaint,Medium,Complaint_1
+"Good morning, I would like to change my booking dates. Please help",Reservation,Medium,Reservation_1
+"Good evening, The toilet is leaking",Maintenance,High,Maintenance_3
+"Hello, The air conditioner is broken. Can you assist me",Maintenance,High,Maintenance_2
+"Hi, I feel unsafe inside the apartment. Can you assist me",Safety,Critical,Safety_9
+There are sparks coming from the socket. Thank you,Safety,Critical,Safety_3
+"Hello, There are sparks coming from the socket. Thank you",Safety,Critical,Safety_3
+"Hello, When will I receive my refund",Payment,Medium,Payment_3
+"Hi, I am disappointed with the service. Thank you",Complaint,Medium,Complaint_0
+"Good evening, There is a fire in the building. Please help",Safety,Critical,Safety_8
+"Good evening, Can I book an additional night",Reservation,Medium,Reservation_5
+"Good evening, Is there a supermarket nearby",General Inquiry,Low,General Inquiry_5
+"Hello, The quality of the accommodation is poor. Thank you",Complaint,Medium,Complaint_9
+"Hi, I cannot unlock the front door. Thank you",Access,High,Access_0
+"Hi, Is there a supermarket nearby",General Inquiry,Low,General Inquiry_5
+"Hello, I am locked outside. Thank you",Access,High,Access_4
+"Good evening, The air conditioner is broken. Thank you",Maintenance,High,Maintenance_2
+The washing machine does not work. Thank you,Maintenance,High,Maintenance_5
+The dishwasher is not working. Can you assist me,Maintenance,High,Maintenance_8
+"Good evening, Is there a supermarket nearby. Please help",General Inquiry,Low,General Inquiry_5
+"Hi, The fire alarm is going off. Can you assist me",Safety,Critical,Safety_2
+"Hi, The access code is not working",Access,High,Access_1
+"Hi, The apartment did not meet my expectations. Thank you",Complaint,Medium,Complaint_5

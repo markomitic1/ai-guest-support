@@ -1,0 +1,49 @@
+message,actual_category,model_prediction,final_category,confidence,human_review,safety_override,priority
+There is a strange gas odor near the stove,Safety,Safety,Safety,0.6779809861218141,True,True,Critical
+"Help, flames are coming from the oven",Safety,Safety,Safety,0.6017298005880531,True,True,Critical
+Something electrical is making sparks,Safety,Safety,Safety,0.728899407224101,True,True,Critical
+A stranger is attempting to force the door open,Safety,Access,Safety,0.23841537285242495,True,True,Critical
+smoke everywhere pls help,Safety,Cleanliness,Safety,0.593995573161613,True,True,Critical
+The carbon monoxide detector is beeping,Safety,Maintenance,Safety,0.28783957248725894,True,True,Critical
+We arrived but cannot get inside,Access,Safety,Safety,0.4460607598078088,True,False,Critical
+The keypad rejects our entry code,Access,Access,Access,0.6593788515199218,False,False,High
+Our keys are missing,Access,Access,Access,0.396305131054431,True,False,High
+Door wont open pls help,Access,Access,Access,0.3210184674738296,True,False,High
+The entrance card stopped working,Access,Access,Access,0.718113122358669,False,False,High
+We are stuck outside the property,Access,Access,Access,0.5123499026079279,True,False,High
+The freezer has stopped working,Maintenance,Maintenance,Maintenance,0.3916557729812311,True,False,High
+Water is dripping from the ceiling,Maintenance,Maintenance,Maintenance,0.454271564623268,True,False,High
+The room is freezing because the radiator is broken,Maintenance,Maintenance,Maintenance,0.2937549205900109,True,False,High
+wifi keeps disconnecting,Maintenance,Maintenance,Maintenance,0.5339089687577537,True,False,High
+The kitchen tap is leaking,Maintenance,Maintenance,Maintenance,0.37886970598997693,True,False,High
+We cannot get any warm water,Maintenance,Maintenance,Maintenance,0.5276303120751612,True,False,High
+There is hair all over the bathroom floor,Cleanliness,Cleanliness,Cleanliness,0.8355364091395464,False,False,Medium
+The bedding looks used,Cleanliness,Cleanliness,Cleanliness,0.20916384142251165,True,False,Medium
+We found leftover food under the sofa,Cleanliness,Complaint,Complaint,0.22132896560366522,True,False,Medium
+room is really dirty,Cleanliness,Cleanliness,Cleanliness,0.7068523742493593,False,False,Medium
+The kitchen surfaces are greasy,Cleanliness,Cleanliness,Cleanliness,0.5929550087077811,True,False,Medium
+Could someone clean the bathroom again,Cleanliness,Cleanliness,Cleanliness,0.5977705618308672,True,False,Medium
+You took money from my account two times,Payment,Payment,Payment,0.23247849999509884,True,False,Medium
+Could you send me a receipt,Payment,Payment,Payment,0.27905622820858217,True,False,Medium
+My bank rejected the transaction,Payment,Reservation,Reservation,0.2828968259431611,True,False,Medium
+still waiting for my refund,Payment,Payment,Payment,0.5558748869355368,True,False,Medium
+The final bill seems too high,Payment,Complaint,Complaint,0.21574186629802758,True,False,Medium
+When will my deposit be released,Payment,Payment,Payment,0.810374321363404,False,False,Medium
+We would like to stay two more nights,Reservation,Reservation,Reservation,0.4617368954726638,True,False,Medium
+Could we move our arrival to Friday,Reservation,Reservation,Reservation,0.2729958919583661,True,False,Medium
+We need to cancel our trip,Reservation,Reservation,Reservation,0.5158003099123084,True,False,Medium
+Can my friend join the booking,Reservation,Reservation,Reservation,0.5390079517720396,True,False,Medium
+Any availability for next month,Reservation,Reservation,Reservation,0.6216034183886125,False,False,Medium
+We accidentally selected the wrong dates,Reservation,Reservation,Reservation,0.6762373316645333,False,False,Medium
+This experience has been very disappointing,Complaint,Complaint,Complaint,0.33256482483038863,True,False,Medium
+The listing looks nothing like the actual property,Complaint,Cleanliness,Cleanliness,0.27387080991079593,True,False,Medium
+People upstairs are making too much noise,Complaint,Complaint,Complaint,0.2952018401277128,True,False,Medium
+Your staff treated us badly,Complaint,Complaint,Complaint,0.5553282752839627,True,False,Medium
+This is not what we expected,Complaint,General Inquiry,General Inquiry,0.3182086889330899,True,False,Low
+I am dissatisfied with the overall experience,Complaint,Complaint,Complaint,0.7026769473631649,False,False,Medium
+When can we arrive at the property,General Inquiry,Payment,Payment,0.29826637419972,True,False,Medium
+Do you have a place to park our car,General Inquiry,General Inquiry,General Inquiry,0.4396229463018407,True,False,Low
+Could you share the internet password,General Inquiry,Maintenance,Maintenance,0.34651149505809153,True,False,High
+Are dogs permitted,General Inquiry,General Inquiry,General Inquiry,0.23221737764334735,True,False,Low
+Is there a grocery store close by,General Inquiry,Safety,Safety,0.39850892310840397,True,False,Critical
+Does the property have a lift,General Inquiry,General Inquiry,General Inquiry,0.7463859644498512,False,False,Low

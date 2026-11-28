@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,safety_recall,safety_precision,training_time_seconds,model_size_mb,average_latency_ms,p95_latency_ms
+improved_model_v2,0.559375,0.48865636563656367,1.0,0.5,0.1487194000510499,0.22964096069335938,1.0305806219548685,1.1015750002115965

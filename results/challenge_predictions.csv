@@ -1,0 +1,49 @@
+message,category,naive_bayes_prediction,naive_bayes_confidence,logistic_regression_prediction,logistic_regression_confidence,improved_model_v2_prediction,improved_model_v2_confidence
+There is a strange gas odor near the stove,Safety,Safety,0.7328281875340814,Safety,0.6808448607580575,Safety,0.6779809861218141
+"Help, flames are coming from the oven",Safety,Safety,0.8283793885305262,Safety,0.5271275547402676,Safety,0.6017298005880531
+Something electrical is making sparks,Safety,Safety,0.7000955511095566,Safety,0.4899250358809285,Safety,0.728899407224101
+A stranger is attempting to force the door open,Safety,Access,0.3333762550601447,Access,0.2635972554439923,Access,0.23841537285242495
+smoke everywhere pls help,Safety,Cleanliness,0.49949812424842166,Cleanliness,0.39891172443726397,Cleanliness,0.593995573161613
+The carbon monoxide detector is beeping,Safety,Maintenance,0.24707242919897912,Maintenance,0.30778524382624983,Maintenance,0.28783957248725894
+We arrived but cannot get inside,Access,Safety,0.5038928459930905,Safety,0.3792206107282282,Safety,0.4460607598078088
+The keypad rejects our entry code,Access,Access,0.5216815638047603,Access,0.41285810595738087,Access,0.6593788515199218
+Our keys are missing,Access,Access,0.2717827322880483,Access,0.31279052556948644,Access,0.396305131054431
+Door wont open pls help,Access,Access,0.4677228106386887,Access,0.30606053316760706,Access,0.3210184674738296
+The entrance card stopped working,Access,Access,0.8214314683979577,Access,0.5500436606156075,Access,0.718113122358669
+We are stuck outside the property,Access,Access,0.5147377629526141,Access,0.40929817545116753,Access,0.5123499026079279
+The freezer has stopped working,Maintenance,Maintenance,0.28175331223901184,Maintenance,0.22287956293946215,Maintenance,0.3916557729812311
+Water is dripping from the ceiling,Maintenance,Safety,0.47905406709968823,Safety,0.300796931890206,Maintenance,0.454271564623268
+The room is freezing because the radiator is broken,Maintenance,Maintenance,0.24707242919897912,Maintenance,0.30778524382624983,Maintenance,0.2937549205900109
+wifi keeps disconnecting,Maintenance,Maintenance,0.5069796051232852,Maintenance,0.30978752314820407,Maintenance,0.5339089687577537
+The kitchen tap is leaking,Maintenance,Maintenance,0.41793096210230485,Maintenance,0.3608271467648741,Maintenance,0.37886970598997693
+We cannot get any warm water,Maintenance,Maintenance,0.5152184760566808,Maintenance,0.3617179978328479,Maintenance,0.5276303120751612
+There is hair all over the bathroom floor,Cleanliness,Cleanliness,0.8844417849444531,Cleanliness,0.7066497723298216,Cleanliness,0.8355364091395464
+The bedding looks used,Cleanliness,Maintenance,0.17363724983620762,Complaint,0.2134970474066326,Cleanliness,0.20916384142251165
+We found leftover food under the sofa,Cleanliness,Maintenance,0.17363724983620762,Complaint,0.2134970474066326,Complaint,0.22132896560366522
+room is really dirty,Cleanliness,Cleanliness,0.6219840813956133,Cleanliness,0.5310931317517781,Cleanliness,0.7068523742493593
+The kitchen surfaces are greasy,Cleanliness,Cleanliness,0.7299455024354272,Cleanliness,0.5271003877646796,Cleanliness,0.5929550087077811
+Could someone clean the bathroom again,Cleanliness,Cleanliness,0.5682506301036916,Cleanliness,0.4245471258394246,Cleanliness,0.5977705618308672
+You took money from my account two times,Payment,Safety,0.2313392886706128,Reservation,0.2332520138718687,Payment,0.23247849999509884
+Could you send me a receipt,Payment,Payment,0.1358110849475536,Payment,0.1584099296284601,Payment,0.27905622820858217
+My bank rejected the transaction,Payment,Reservation,0.3242933409353094,Reservation,0.3435906256150061,Reservation,0.2828968259431611
+still waiting for my refund,Payment,Payment,0.7505979002248933,Payment,0.5642615270447313,Payment,0.5558748869355368
+The final bill seems too high,Payment,Maintenance,0.17363724983620762,Complaint,0.2134970474066326,Complaint,0.21574186629802758
+When will my deposit be released,Payment,Payment,0.8929509398843233,Payment,0.6965492171043965,Payment,0.810374321363404
+We would like to stay two more nights,Reservation,Reservation,0.5063794455098343,Reservation,0.39683212566054477,Reservation,0.4617368954726638
+Could we move our arrival to Friday,Reservation,Reservation,0.4032103466095603,Reservation,0.3414162835662313,Reservation,0.2729958919583661
+We need to cancel our trip,Reservation,Reservation,0.8569400579862392,Reservation,0.5130528084852115,Reservation,0.5158003099123084
+Can my friend join the booking,Reservation,Reservation,0.398270181655113,Reservation,0.5098811537575255,Reservation,0.5390079517720396
+Any availability for next month,Reservation,Reservation,0.5065843676919566,Reservation,0.40883192693467424,Reservation,0.6216034183886125
+We accidentally selected the wrong dates,Reservation,Reservation,0.8754556788445464,Reservation,0.7322898839391855,Reservation,0.6762373316645333
+This experience has been very disappointing,Complaint,Payment,0.40338209714154594,Payment,0.285704994341147,Complaint,0.33256482483038863
+The listing looks nothing like the actual property,Complaint,Maintenance,0.17363724983620762,Complaint,0.2134970474066326,Cleanliness,0.27387080991079593
+People upstairs are making too much noise,Complaint,General Inquiry,0.24176163649613988,General Inquiry,0.22638244690318074,Complaint,0.2952018401277128
+Your staff treated us badly,Complaint,Complaint,0.5359054831154819,Complaint,0.39680086691205685,Complaint,0.5553282752839627
+This is not what we expected,Complaint,Maintenance,0.44642160269812065,Maintenance,0.44743541260619,General Inquiry,0.3182086889330899
+I am dissatisfied with the overall experience,Complaint,Complaint,0.8508248235467357,Complaint,0.725986893637456,Complaint,0.7026769473631649
+When can we arrive at the property,General Inquiry,Payment,0.43365330646312955,Payment,0.3104379855768851,Payment,0.29826637419972
+Do you have a place to park our car,General Inquiry,General Inquiry,0.31329351794065846,General Inquiry,0.3425640754617518,General Inquiry,0.4396229463018407
+Could you share the internet password,General Inquiry,Maintenance,0.5255801643952989,Maintenance,0.3463878501298974,Maintenance,0.34651149505809153
+Are dogs permitted,General Inquiry,General Inquiry,0.24176163649613988,General Inquiry,0.22638244690318074,General Inquiry,0.23221737764334735
+Is there a grocery store close by,General Inquiry,Safety,0.25814684981601144,Safety,0.3233252888891598,Safety,0.39850892310840397
+Does the property have a lift,General Inquiry,General Inquiry,0.8414037945430018,General Inquiry,0.7885712370068124,General Inquiry,0.7463859644498512

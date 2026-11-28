@@ -1,0 +1,49 @@
+message,category
+There is a strange gas odor near the stove,Safety
+"Help, flames are coming from the oven",Safety
+Something electrical is making sparks,Safety
+A stranger is attempting to force the door open,Safety
+smoke everywhere pls help,Safety
+The carbon monoxide detector is beeping,Safety
+We arrived but cannot get inside,Access
+The keypad rejects our entry code,Access
+Our keys are missing,Access
+Door wont open pls help,Access
+The entrance card stopped working,Access
+We are stuck outside the property,Access
+The freezer has stopped working,Maintenance
+Water is dripping from the ceiling,Maintenance
+The room is freezing because the radiator is broken,Maintenance
+wifi keeps disconnecting,Maintenance
+The kitchen tap is leaking,Maintenance
+We cannot get any warm water,Maintenance
+There is hair all over the bathroom floor,Cleanliness
+The bedding looks used,Cleanliness
+We found leftover food under the sofa,Cleanliness
+room is really dirty,Cleanliness
+The kitchen surfaces are greasy,Cleanliness
+Could someone clean the bathroom again,Cleanliness
+You took money from my account two times,Payment
+Could you send me a receipt,Payment
+My bank rejected the transaction,Payment
+still waiting for my refund,Payment
+The final bill seems too high,Payment
+When will my deposit be released,Payment
+We would like to stay two more nights,Reservation
+Could we move our arrival to Friday,Reservation
+We need to cancel our trip,Reservation
+Can my friend join the booking,Reservation
+Any availability for next month,Reservation
+We accidentally selected the wrong dates,Reservation
+This experience has been very disappointing,Complaint
+The listing looks nothing like the actual property,Complaint
+People upstairs are making too much noise,Complaint
+Your staff treated us badly,Complaint
+This is not what we expected,Complaint
+I am dissatisfied with the overall experience,Complaint
+When can we arrive at the property,General Inquiry
+Do you have a place to park our car,General Inquiry
+Could you share the internet password,General Inquiry
+Are dogs permitted,General Inquiry
+Is there a grocery store close by,General Inquiry
+Does the property have a lift,General Inquiry
